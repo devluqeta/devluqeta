@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 396" width="640" height="396" role="img" aria-labelledby="lg-t lg-d">
+<title id="lg-t">Linguagens nos repositórios públicos</title>
+<desc id="lg-d">Distribuição por bytes de código nos 14 repositórios com código: TypeScript 51,0%, CSS 25,9%, PHP 9,6%, HTML 5,9%, JavaScript 4,9%, Outros 2,6%.</desc>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="lg-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="lg-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="lg-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<pattern id="lg-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="lg-clip"><rect x="0" y="0" width="640" height="396" rx="22"/></clipPath>
+</defs>
+<defs>
+<clipPath id="lg-bar"><rect x="30" y="140" width="580" height="26" rx="13"/></clipPath>
+<linearGradient id="lg-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#lg-clip)">
+<rect x="0" y="0" width="640" height="396" fill="url(#lg-bg)"/>
+<rect x="0" y="0" width="640" height="396" fill="url(#lg-aura)"/>
+<rect x="0" y="0" width="640" height="396" fill="url(#lg-dots)" opacity=".55"/>
+<rect x="0" y="0" width="640" height="2" fill="url(#lg-top)" opacity=".9"/>
+<path d="M22 12V22H12" fill="none" stroke="#4C93FF" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+<path d="M618 384V374H628" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+</g>
+<rect x=".75" y=".75" width="638.5" height="394.5" rx="21.25" fill="none" stroke="url(#lg-edge)" stroke-width="1.5"/>
+<text x="30" y="40" class="m" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">LINGUAGENS // VOLUME DE CÓDIGO</text>
+<text x="610" y="40" class="m" font-size="12" letter-spacing="1" fill="#7089AD" text-anchor="end">14 REPOS COM CÓDIGO</text>
+<line x1="30" y1="56" x2="610" y2="56" stroke="#1B2C4B" stroke-width="1"/>
+
+<text x="30" y="94" class="s" font-size="26" font-weight="700" fill="#F8FAFC">Distribuição por linguagem</text>
+<text x="30" y="118" class="s" font-size="14.5" fill="#8FA6C4">Participação por bytes de código nos repositórios públicos</text>
+
+<g clip-path="url(#lg-bar)">
+<rect x="30.00" y="140" width="293.07" height="26" fill="#7CC4FF"/>
+<rect x="326.07" y="140" width="147.32" height="26" fill="#3B82F6"/>
+<rect x="476.39" y="140" width="52.80" height="26" fill="#2563EB"/>
+<rect x="532.18" y="140" width="31.07" height="26" fill="#60A5FA"/>
+<rect x="566.26" y="140" width="25.40" height="26" fill="#1D4ED8"/>
+<rect x="594.65" y="140" width="15.35" height="26" fill="#3F4F6B"/>
+<rect x="607.00" y="140" width="3.00" height="26" fill="#3F4F6B"/>
+<rect x="30" y="140" width="580" height="9" fill="url(#lg-shine)"/>
+</g>
+
+<g>
+<rect x="30" y="198" width="13" height="13" rx="3.5" fill="#7CC4FF"/>
+<text x="54" y="212" class="s" font-size="20" font-weight="600" fill="#F1F5F9">TypeScript</text>
+<text x="306" y="212" class="m" font-size="18" font-weight="700" fill="#9BD8FF" text-anchor="end">51,0%</text>
+<text x="54" y="231" class="m" font-size="13" fill="#7089AD">1,12 MB de código</text>
+</g>
+<g>
+<rect x="30" y="248" width="13" height="13" rx="3.5" fill="#3B82F6"/>
+<text x="54" y="262" class="s" font-size="20" font-weight="600" fill="#F1F5F9">CSS</text>
+<text x="306" y="262" class="m" font-size="18" font-weight="700" fill="#9BD8FF" text-anchor="end">25,9%</text>
+<text x="54" y="281" class="m" font-size="13" fill="#7089AD">581,0 KB de código</text>
+</g>
+<g>
+<rect x="30" y="298" width="13" height="13" rx="3.5" fill="#2563EB"/>
+<text x="54" y="312" class="s" font-size="20" font-weight="600" fill="#F1F5F9">PHP</text>
+<text x="306" y="312" class="m" font-size="18" font-weight="700" fill="#9BD8FF" text-anchor="end">9,6%</text>
+<text x="54" y="331" class="m" font-size="13" fill="#7089AD">215,7 KB de código</text>
+</g>
+<g>
+<rect x="320" y="198" width="13" height="13" rx="3.5" fill="#60A5FA"/>
+<text x="344" y="212" class="s" font-size="20" font-weight="600" fill="#F1F5F9">HTML</text>
+<text x="596" y="212" class="m" font-size="18" font-weight="700" fill="#9BD8FF" text-anchor="end">5,9%</text>
+<text x="344" y="231" class="m" font-size="13" fill="#7089AD">131,7 KB de código</text>
+</g>
+<g>
+<rect x="320" y="248" width="13" height="13" rx="3.5" fill="#1D4ED8"/>
+<text x="344" y="262" class="s" font-size="20" font-weight="600" fill="#F1F5F9">JavaScript</text>
+<text x="596" y="262" class="m" font-size="18" font-weight="700" fill="#9BD8FF" text-anchor="end">4,9%</text>
+<text x="344" y="281" class="m" font-size="13" fill="#7089AD">109,8 KB de código</text>
+</g>
+<g>
+<rect x="320" y="298" width="13" height="13" rx="3.5" fill="#3F4F6B"/>
+<text x="344" y="312" class="s" font-size="20" font-weight="600" fill="#F1F5F9">Outros (5)</text>
+<text x="596" y="312" class="m" font-size="18" font-weight="700" fill="#A9BDD9" text-anchor="end">2,6%</text>
+<text x="344" y="331" class="m" font-size="13" fill="#7089AD">59,3 KB de código</text>
+</g>
+
+<line x1="30" y1="348" x2="610" y2="348" stroke="#1B2C4B" stroke-width="1"/>
+<text x="30" y="374" class="m" font-size="12.5" fill="#5E7699">Outros: Hack, C#, SCSS, Python, Dart</text>
+<text x="610" y="374" class="m" font-size="12.5" fill="#5E7699" text-anchor="end">total: 2,19 MB</text>
+</svg>

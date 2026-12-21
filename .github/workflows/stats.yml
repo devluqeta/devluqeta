@@ -1,0 +1,53 @@
+name: 📊 Estatísticas do perfil
+
+on:
+  schedule:
+    - cron: "23 9 * * *" # diário, ~06:23 (BRT)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/generate-stats.mjs"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Gerar cards SVG (dados reais da API do GitHub)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: devluqeta
+        run: node .github/scripts/generate-stats.mjs
+
+      - name: Commitar somente se algo mudou
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- assets/cards)" ]; then
+            echo "Sem mudanças nos cards. Nada a commitar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cards
+          git commit -m "chore(stats): atualizar cards do perfil"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

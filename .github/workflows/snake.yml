@@ -2,32 +2,40 @@ name: 🐍 Snake Contributions
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 6 * * *" # diário, ~03:17 (BRT)
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-snake
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v3
-
-      - name: Generate Snake (dark + light)
-        uses: Platane/snk@v3
+      - name: Gerar cobrinha (tema escuro)
+        uses: Platane/snk@v3.5.0
+        id: snake-dark
         with:
           github_user_name: devluqeta
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg
-            dist/github-contribution-grid-snake.gif
-
-      - name: Deploy to output branch
-        uses: crazy-max/ghaction-github-pages@v3
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#38BDF8&color_dots=#0F1B2D,#0C2F5E,#1554AD,#2F7DFF,#8CC8FF
+      - name: Gerar cobrinha (tema claro)
+        uses: Platane/snk@v3.5.0
+        id: snake-light
+        with:
+          github_user_name: devluqeta
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#1D4ED8&color_dots=#E8EEF7,#C7DCFF,#7FB2FF,#2F82F0,#0B3D91
+      - name: Publicar no branch output
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: output
           build_dir: dist
+          jekyll: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

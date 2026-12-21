@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="ac-t ac-d">
+<title id="ac-t">Contribuições mês a mês</title>
+<desc id="ac-d">Contribuições mês a mês (jan – dez de 2026): jan 3, fev 3, mar 32, abr 23, mai 7, jun 14, jul 22, ago 10, set 7, out 41, nov 24, dez 156. Pico de 61 contribuições em 15 dez; 84 dias com contribuição.</desc>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="ac-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="ac-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="ac-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="ac-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<pattern id="ac-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="ac-clip"><rect x="0" y="0" width="640" height="420" rx="22"/></clipPath>
+</defs>
+<defs>
+<linearGradient id="ac-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA8FF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+<linearGradient id="ac-bar-hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset=".45" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<linearGradient id="ac-base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".5" stop-color="#4C93FF" stop-opacity=".8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#ac-clip)">
+<rect x="0" y="0" width="640" height="420" fill="url(#ac-bg)"/>
+<rect x="0" y="0" width="640" height="420" fill="url(#ac-aura)"/>
+<rect x="0" y="0" width="640" height="420" fill="url(#ac-dots)" opacity=".55"/>
+<rect x="0" y="0" width="640" height="2" fill="url(#ac-top)" opacity=".9"/>
+<path d="M22 12V22H12" fill="none" stroke="#4C93FF" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+<path d="M618 408V398H628" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+</g>
+<rect x=".75" y=".75" width="638.5" height="418.5" rx="21.25" fill="none" stroke="url(#ac-edge)" stroke-width="1.5"/>
+<text x="30" y="40" class="m" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">ATIVIDADE // ÚLTIMOS 12 MESES</text>
+<text x="610" y="40" class="m" font-size="12" letter-spacing="1" fill="#7089AD" text-anchor="end">PICO: 61 EM 15 DEZ 2026</text>
+<line x1="30" y1="56" x2="610" y2="56" stroke="#1B2C4B" stroke-width="1"/>
+
+<text x="30" y="92" class="s" font-size="26" font-weight="700" fill="#F8FAFC">Contribuições mês a mês</text>
+<text x="30" y="116" class="s" font-size="14.5" fill="#8FA6C4">Calendário público do GitHub · jan – dez de 2026</text>
+
+<line x1="30" y1="276.5" x2="610" y2="276.5" stroke="#1E3357" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="30" y1="235.0" x2="610" y2="235.0" stroke="#1E3357" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="30" y1="193.5" x2="610" y2="193.5" stroke="#1E3357" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="30" y1="318" x2="610" y2="318" stroke="url(#ac-base)" stroke-width="1.5"/>
+<g>
+
+<path d="M39.2 318 V318.0 Q39.2 312.0 45.2 312.0 H63.2 Q69.2 312.0 69.2 318.0 V318 Z" fill="url(#ac-bar)"/>
+<text x="54.2" y="303.0" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">3</text>
+<text x="54.2" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">jan</text>
+</g>
+<g>
+
+<path d="M87.5 318 V318.0 Q87.5 312.0 93.5 312.0 H111.5 Q117.5 312.0 117.5 318.0 V318 Z" fill="url(#ac-bar)"/>
+<text x="102.5" y="303.0" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">3</text>
+<text x="102.5" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">fev</text>
+</g>
+<g>
+
+<path d="M135.8 318 V289.9 Q135.8 283.9 141.8 283.9 H159.8 Q165.8 283.9 165.8 289.9 V318 Z" fill="url(#ac-bar)"/>
+<text x="150.8" y="274.9" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">32</text>
+<text x="150.8" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">mar</text>
+</g>
+<g>
+
+<path d="M184.2 318 V299.5 Q184.2 293.5 190.2 293.5 H208.2 Q214.2 293.5 214.2 299.5 V318 Z" fill="url(#ac-bar)"/>
+<text x="199.2" y="284.5" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">23</text>
+<text x="199.2" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">abr</text>
+</g>
+<g>
+
+<path d="M232.5 318 V316.6 Q232.5 310.6 238.5 310.6 H256.5 Q262.5 310.6 262.5 316.6 V318 Z" fill="url(#ac-bar)"/>
+<text x="247.5" y="301.6" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">7</text>
+<text x="247.5" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">mai</text>
+</g>
+<g>
+
+<path d="M280.8 318 V309.1 Q280.8 303.1 286.8 303.1 H304.8 Q310.8 303.1 310.8 309.1 V318 Z" fill="url(#ac-bar)"/>
+<text x="295.8" y="294.1" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">14</text>
+<text x="295.8" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">jun</text>
+</g>
+<g>
+
+<path d="M329.2 318 V300.6 Q329.2 294.6 335.2 294.6 H353.2 Q359.2 294.6 359.2 300.6 V318 Z" fill="url(#ac-bar)"/>
+<text x="344.2" y="285.6" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">22</text>
+<text x="344.2" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">jul</text>
+</g>
+<g>
+
+<path d="M377.5 318 V313.4 Q377.5 307.4 383.5 307.4 H401.5 Q407.5 307.4 407.5 313.4 V318 Z" fill="url(#ac-bar)"/>
+<text x="392.5" y="298.4" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">10</text>
+<text x="392.5" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">ago</text>
+</g>
+<g>
+
+<path d="M425.8 318 V316.6 Q425.8 310.6 431.8 310.6 H449.8 Q455.8 310.6 455.8 316.6 V318 Z" fill="url(#ac-bar)"/>
+<text x="440.8" y="301.6" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">7</text>
+<text x="440.8" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">set</text>
+</g>
+<g>
+
+<path d="M474.2 318 V280.4 Q474.2 274.4 480.2 274.4 H498.2 Q504.2 274.4 504.2 280.4 V318 Z" fill="url(#ac-bar)"/>
+<text x="489.2" y="265.4" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">41</text>
+<text x="489.2" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">out</text>
+</g>
+<g>
+
+<path d="M522.5 318 V298.5 Q522.5 292.5 528.5 292.5 H546.5 Q552.5 292.5 552.5 298.5 V318 Z" fill="url(#ac-bar)"/>
+<text x="537.5" y="283.5" class="m" font-size="14" font-weight="500" fill="#B9CDE8" text-anchor="middle">24</text>
+<text x="537.5" y="342" class="m" font-size="14.5" font-weight="500" fill="#8FA6C4" text-anchor="middle">nov</text>
+</g>
+<g>
+<rect x="566.8" y="148.0" width="38" height="170.0" rx="8" fill="#2F7DFF" opacity=".14"/>
+<path d="M570.8 318 V158.0 Q570.8 152.0 576.8 152.0 H594.8 Q600.8 152.0 600.8 158.0 V318 Z" fill="url(#ac-bar-hot)"/>
+<text x="585.8" y="143.0" class="m" font-size="14" font-weight="700" fill="#D6EEFF" text-anchor="middle">156</text>
+<text x="585.8" y="342" class="m" font-size="14.5" font-weight="700" fill="#7DD3FC" text-anchor="middle">dez</text>
+</g>
+
+<line x1="30" y1="366" x2="610" y2="366" stroke="#1B2C4B" stroke-width="1"/>
+<text x="30" y="392" class="s" font-size="14.5" fill="#9FB3D1">Mês mais ativo: <tspan font-weight="700" fill="#E2ECFA">dez (156)</tspan> · pico diário: <tspan font-weight="700" fill="#E2ECFA">61 em 15 dez</tspan></text>
+<text x="610" y="392" class="m" font-size="13" fill="#7DD3FC" text-anchor="end">84 dias ativos</text>
+</svg>
