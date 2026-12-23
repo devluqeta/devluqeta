@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 594" width="640" height="594" role="img" aria-labelledby="t d">
+<title id="t">Projeto — Cabra</title>
+<desc id="d">Cabra (devluqeta/cabra) — versão mobile do card: Centro de controle desktop para provedores, modelos, cotas, agentes e mascotes de IA. Tecnologias: Electron, React, TypeScript, Vite, Tailwind CSS. Indicadores reais: TypeScript, MIT, v3.3.0, atualizado em dez/2026. Capa em arte conceitual vetorial.</desc>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="pm-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="pm-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="pm-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="pm-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<radialGradient id="pm-aura2" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".11"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+<pattern id="pm-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="pm-clip"><rect x="0" y="0" width="640" height="594" rx="22"/></clipPath>
+</defs>
+<defs><linearGradient id="pj-title" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#8FCBFF"/></linearGradient></defs>
+<defs>
+<linearGradient id="pj-btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D8EFF"/><stop offset="1" stop-color="#1A46B8"/></linearGradient>
+<linearGradient id="pj-win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13294E"/><stop offset="1" stop-color="#081326"/></linearGradient>
+<radialGradient id="pj-orb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".28" stop-color="#8CCBFF"/><stop offset=".55" stop-color="#2F7DFF"/><stop offset=".86" stop-color="#153A8A"/><stop offset="1" stop-color="#081A3F"/></radialGradient>
+<radialGradient id="pj-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".4"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="pj-glowr" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF3B5C" stop-opacity=".45"/><stop offset="1" stop-color="#FF3B5C" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#pm-clip)">
+<rect x="0" y="0" width="640" height="594" fill="url(#pm-bg)"/>
+<rect x="0" y="0" width="640" height="594" fill="url(#pm-aura)"/>
+<rect x="0" y="0" width="640" height="594" fill="url(#pm-aura2)"/>
+<rect x="0" y="0" width="640" height="594" fill="url(#pm-dots)" opacity=".5"/>
+<rect x="0" y="0" width="640" height="2" fill="url(#pm-top)" opacity=".9"/>
+<path d="M21 11V21H11" fill="none" stroke="#4C93FF" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+<path d="M619 583V573H629" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+</g>
+<rect x=".75" y=".75" width="638.5" height="592.5" rx="21.25" fill="none" stroke="url(#pm-edge)" stroke-width="1.5"/>
+<text x="26" y="40" class="m" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#5CC8FF">01 // PROJETO EM DESTAQUE</text>
+<text x="614" y="40" class="m" font-size="10.5" letter-spacing="1" fill="#7089AD" text-anchor="end">DESKTOP · IA · OPEN SOURCE</text>
+<text x="24" y="106" class="s" font-size="54" font-weight="800" letter-spacing="-1" fill="url(#pj-title)">Cabra</text>
+<text x="26" y="138" class="s" font-size="17.5" font-weight="500" fill="#B9C8E0">Centro de controle desktop para provedores,</text>
+<text x="26" y="162" class="s" font-size="17.5" font-weight="500" fill="#B9C8E0">modelos, cotas, agentes e mascotes de IA.</text>
+<rect x="26" y="180" width="84" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="38" y="199.4" class="m" font-size="12.5" fill="#C4D8F3">Electron</text>
+<rect x="117" y="180" width="62" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="129" y="199.4" class="m" font-size="12.5" fill="#C4D8F3">React</text>
+<rect x="186" y="180" width="99" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="198" y="199.4" class="m" font-size="12.5" fill="#C4D8F3">TypeScript</text>
+<rect x="292" y="180" width="54" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="304" y="199.4" class="m" font-size="12.5" fill="#C4D8F3">Vite</text>
+<rect x="353" y="180" width="114" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="365" y="199.4" class="m" font-size="12.5" fill="#C4D8F3">Tailwind CSS</text>
+<line x1="26" y1="224" x2="614" y2="224" stroke="#1B2E50" stroke-width="1"/>
+<rect x="26" y="234" width="588" height="256" rx="18" fill="#081326" stroke="#1E3558" stroke-width="1.1"/>
+<g transform="translate(320 360) scale(0.9)">
+<ellipse cx="0" cy="0" rx="176" ry="132" fill="url(#pj-glow)"/>
+<ellipse cx="46" cy="-52" rx="70" ry="56" fill="url(#pj-glowr)" opacity=".6"/>
+<g transform="rotate(6 22 18)">
+<rect x="-126" y="-56" width="262" height="182" rx="22" fill="#0B1A33" stroke="#2A4A7E" stroke-width="1.5" opacity=".85"/>
+</g>
+<g transform="rotate(-4 -10 -8)">
+<rect x="-150" y="-112" width="278" height="192" rx="20" fill="url(#pj-win)" stroke="#4C93FF" stroke-width="1.7"/>
+<circle cx="-132" cy="-92" r="4" fill="#FF3B5C"/><circle cx="-119" cy="-92" r="4" fill="#38BDF8"/><circle cx="-106" cy="-92" r="4" fill="#2F7DFF"/>
+<line x1="-150" y1="-78" x2="128" y2="-78" stroke="#24406E" stroke-width="1.2"/>
+<rect x="-150" y="-78" width="66" height="158" fill="#081429" opacity=".8"/>
+<line x1="-84" y1="-78" x2="-84" y2="80" stroke="#24406E" stroke-width="1.2"/>
+<rect x="-137" y="-60" width="40" height="7" rx="3.5" fill="#2F7DFF"/>
+<rect x="-137" y="-42" width="34" height="6" rx="3" fill="#1E3A6A"/>
+<rect x="-137" y="-26" width="40" height="6" rx="3" fill="#1E3A6A"/>
+<rect x="-137" y="-10" width="28" height="6" rx="3" fill="#1E3A6A"/>
+<rect x="-137" y="6" width="36" height="6" rx="3" fill="#1E3A6A"/>
+<rect x="-137" y="22" width="24" height="6" rx="3" fill="#1E3A6A"/>
+<circle cx="-117" cy="64" r="8" fill="#FF3B5C"/><path d="M-121 64l3 3 5-6" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="-70" y="-52" class="m" font-size="9.5" fill="#5E82B5">PROVEDORES // COTAS</text>
+<rect x="-70" y="-42" width="182" height="6" rx="3" fill="#142C52"/><rect x="-70" y="-42" width="118" height="6" rx="3" fill="#38BDF8"/>
+<circle cx="48" cy="-39" r="7.5" fill="#E0F2FF" stroke="#2F7DFF" stroke-width="2.2"/>
+<rect x="-70" y="-22" width="182" height="6" rx="3" fill="#142C52"/><rect x="-70" y="-22" width="150" height="6" rx="3" fill="#2F7DFF"/>
+<circle cx="80" cy="-19" r="7.5" fill="#E0F2FF" stroke="#2F7DFF" stroke-width="2.2"/>
+<rect x="-70" y="-2" width="182" height="6" rx="3" fill="#142C52"/><rect x="-70" y="-2" width="84" height="6" rx="3" fill="#4C93FF"/>
+<circle cx="14" cy="1" r="7.5" fill="#E0F2FF" stroke="#2F7DFF" stroke-width="2.2"/>
+<rect x="-70" y="22" width="52" height="48" rx="9" fill="#0B1E3D" stroke="#2A4C82" stroke-width="1.2"/>
+<rect x="-58" y="44" width="7" height="18" rx="2" fill="#2F7DFF"/><rect x="-46" y="36" width="7" height="26" rx="2" fill="#38BDF8"/><rect x="-34" y="30" width="7" height="32" rx="2" fill="#7CC4FF"/>
+<rect x="-8" y="22" width="52" height="48" rx="9" fill="#0B1E3D" stroke="#2A4C82" stroke-width="1.2"/>
+<circle cx="18" cy="46" r="14" fill="none" stroke="#223F6B" stroke-width="5"/>
+<path d="M18 32a14 14 0 0 1 13 9" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-linecap="round"/>
+<text x="18" y="50" class="m" font-size="10" font-weight="700" fill="#EAF2FF" text-anchor="middle">75</text>
+<rect x="52" y="22" width="60" height="48" rx="9" fill="#0B1E3D" stroke="#2A4C82" stroke-width="1.2"/>
+<circle cx="82" cy="46" r="13" fill="url(#pj-orb)"/>
+<circle cx="82" cy="46" r="18" fill="none" stroke="#38BDF8" stroke-opacity=".5" stroke-width="1" stroke-dasharray="2 4"/>
+</g>
+<rect x="78" y="-112" width="78" height="24" rx="12" fill="#0B1A33" stroke="#FF3B5C" stroke-width="1.2"/>
+<circle cx="92" cy="-100" r="3.2" fill="#FF3B5C"/><text x="100" y="-96.5" class="m" font-size="8.5" font-weight="700" letter-spacing=".8" fill="#FFB3C0">OPEN SOURCE</text>
+<circle cx="-160" cy="86" r="4.5" fill="#38BDF8"/><circle cx="150" cy="-100" r="3.2" fill="#7DD3FC"/><circle cx="158" cy="72" r="2.6" fill="#2F7DFF"/>
+</g>
+<text x="602" y="474" class="m" font-size="9.5" letter-spacing="1.2" fill="#4F678A" text-anchor="end">ARTE CONCEITUAL</text>
+<text x="26" y="517" class="m" font-size="12.5" fill="#8FA6C4">TypeScript · MIT · v3.3.0 · atualizado em dez/2026</text>
+<g>
+<rect x="26" y="532" width="218" height="44" rx="12" fill="url(#pj-btn)" stroke="#9BD0FF" stroke-width="1.3"/>
+<rect x="34" y="533.5" width="202" height="1.8" rx=".9" fill="#FFFFFF" opacity=".35"/>
+<text x="42" y="558.5" class="m" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#FFFFFF">VER REPOSITÓRIO</text>
+<g transform="translate(210.00 544.00) scale(0.8333)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.5 7H17v8.5"/></g>
+</g>
+<text x="614" y="560" class="m" font-size="10.5" fill="#5E7699" text-anchor="end">captura real abaixo ↓</text>
+</svg>

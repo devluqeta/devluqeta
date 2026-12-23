@@ -1,69 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-labelledby="pj03-t pj03-d">
-<title id="pj03-t">Projeto em destaque — Feira ETEC 2024</title>
-<desc id="pj03-d">Feira ETEC 2024 (devluqeta/Feira-Etec): Cadastro de visitantes da Feira de Ciências da ETEC 2024, com triagem e aviso via WhatsApp. Tecnologias: PHP, MySQL, JavaScript, Bootstrap. PHP, atualizado em fev/2025.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 316" width="880" height="316" role="img" aria-labelledby="t d">
+<title id="t">Projeto — Feira ETEC 2024</title>
+<desc id="d">Feira ETEC 2024 (devluqeta/Feira-Etec) — projeto: Cadastro de visitantes da Feira de Ciências da ETEC 2024, com triagem e aviso via WhatsApp. Tecnologias: PHP, MySQL, JavaScript, Bootstrap. Indicadores reais: PHP, atualizado em fev/2025. Capa em arte conceitual vetorial; capturas reais ficam no repositório.</desc>
 <style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
 <defs>
-<linearGradient id="pj03-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
-<linearGradient id="pj03-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
-<linearGradient id="pj03-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
-<radialGradient id="pj03-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
-<pattern id="pj03-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
-<clipPath id="pj03-clip"><rect x="0" y="0" width="640" height="240" rx="22"/></clipPath>
+<linearGradient id="pj-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="pj-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="pj-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="pj-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<radialGradient id="pj-aura2" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".11"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+<pattern id="pj-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="pj-clip"><rect x="0" y="0" width="880" height="316" rx="22"/></clipPath>
 </defs>
+<defs><linearGradient id="pj-title" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A9D6FF"/></linearGradient></defs>
 <defs>
-<linearGradient id="pj-win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12294D"/><stop offset="1" stop-color="#081326"/></linearGradient>
-<radialGradient id="pj-orb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#E0F2FF"/><stop offset=".45" stop-color="#38BDF8"/><stop offset="1" stop-color="#1D4ED8"/></radialGradient>
+<linearGradient id="pj-btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D8EFF"/><stop offset="1" stop-color="#1A46B8"/></linearGradient>
+<linearGradient id="pj-win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13294E"/><stop offset="1" stop-color="#081326"/></linearGradient>
+<radialGradient id="pj-orb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".28" stop-color="#8CCBFF"/><stop offset=".55" stop-color="#2F7DFF"/><stop offset=".86" stop-color="#153A8A"/><stop offset="1" stop-color="#081A3F"/></radialGradient>
+<radialGradient id="pj-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".4"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="pj-glowr" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF3B5C" stop-opacity=".45"/><stop offset="1" stop-color="#FF3B5C" stop-opacity="0"/></radialGradient>
 </defs>
-<g clip-path="url(#pj03-clip)">
-<rect x="0" y="0" width="640" height="240" fill="url(#pj03-bg)"/>
-<rect x="0" y="0" width="640" height="240" fill="url(#pj03-aura)"/>
-<rect x="0" y="0" width="640" height="240" fill="url(#pj03-dots)" opacity=".55"/>
-<rect x="0" y="0" width="640" height="2" fill="url(#pj03-top)" opacity=".9"/>
-<path d="M22 12V22H12" fill="none" stroke="#4C93FF" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
-<path d="M618 228V218H628" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+<g clip-path="url(#pj-clip)">
+<rect x="0" y="0" width="880" height="316" fill="url(#pj-bg)"/>
+<rect x="0" y="0" width="880" height="316" fill="url(#pj-aura)"/>
+<rect x="0" y="0" width="880" height="316" fill="url(#pj-aura2)"/>
+<rect x="0" y="0" width="880" height="316" fill="url(#pj-dots)" opacity=".5"/>
+<rect x="0" y="0" width="880" height="2" fill="url(#pj-top)" opacity=".9"/>
+<path d="M21 11V21H11" fill="none" stroke="#4C93FF" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+<path d="M859 305V295H869" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
 </g>
-<rect x=".75" y=".75" width="638.5" height="238.5" rx="21.25" fill="none" stroke="url(#pj03-edge)" stroke-width="1.5"/>
-<text x="606" y="222" class="s" font-size="150" font-weight="800" fill="#2F7DFF" opacity=".07" text-anchor="end">03</text>
-
-<text x="30" y="42" class="m" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">03 // WEB · EDUCAÇÃO · PHP</text>
-<text x="588" y="42" class="m" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#7DD3FC" text-anchor="end">VER REPOSITÓRIO</text>
-<path d="M594 42 L604 32 M596 32 H604 V40" fill="none" stroke="#7DD3FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-
-<text x="30" y="92" class="s" font-size="36" font-weight="800" letter-spacing="-.5" fill="#F8FAFC">Feira ETEC 2024</text>
-<text x="30" y="124" class="s" font-size="18" fill="#B9C8E0">Cadastro de visitantes da Feira de Ciências da</text>
-<text x="30" y="147" class="s" font-size="18" fill="#B9C8E0">ETEC 2024, com triagem e aviso via WhatsApp.</text>
-
-<rect x="30" y="165" width="47" height="26" rx="13" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
-<text x="41" y="182.5" class="m" font-size="13" fill="#C4D8F3">PHP</text>
-<rect x="83" y="165" width="63" height="26" rx="13" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
-<text x="94" y="182.5" class="m" font-size="13" fill="#C4D8F3">MySQL</text>
-<rect x="152" y="165" width="104" height="26" rx="13" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
-<text x="163" y="182.5" class="m" font-size="13" fill="#C4D8F3">JavaScript</text>
-<rect x="262" y="165" width="96" height="26" rx="13" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
-<text x="273" y="182.5" class="m" font-size="13" fill="#C4D8F3">Bootstrap</text>
-
-<line x1="30" y1="204" x2="610" y2="204" stroke="#1B2C4B" stroke-width="1"/>
-<text x="30" y="225" class="m" font-size="13" fill="#7D93B2">devluqeta/Feira-Etec</text>
-<text x="596" y="225" class="m" font-size="12.5" fill="#93A9C7" text-anchor="end">PHP · atualizado em fev/2025</text>
-<g transform="translate(536 112)">
-<ellipse cx="0" cy="8" rx="84" ry="68" fill="#2F7DFF" opacity=".10"/>
-<g transform="rotate(-10 -4 4)">
-<rect x="-66" y="-38" width="128" height="76" rx="14" fill="url(#pj-win)" stroke="#4C93FF" stroke-width="1.8"/>
-<circle cx="-66" cy="0" r="7" fill="#060A14" stroke="#4C93FF" stroke-width="1.6"/>
-<circle cx="62" cy="0" r="7" fill="#060A14" stroke="#4C93FF" stroke-width="1.6"/>
-<line x1="-38" y1="-38" x2="-38" y2="38" stroke="#2C4C80" stroke-width="1.4" stroke-dasharray="3 4"/>
-<path d="M-28 -12 L-4 -22 L20 -12 L-4 -2 Z" fill="#38BDF8" opacity=".9"/>
-<path d="M-20 -8 V2 C-20 8 -12 12 -4 12 C4 12 12 8 12 2 V-8 L-4 0 Z" fill="#1D4ED8"/>
-<line x1="-4" y1="-2" x2="-4" y2="14" stroke="#BAE6FD" stroke-width="1.6"/>
-<rect x="-20" y="22" width="34" height="6" rx="3" fill="#2F5B9E"/>
-<circle cx="34" cy="-14" r="9" fill="none" stroke="#7DD3FC" stroke-width="1.8"/>
-<path d="M29 -14 L33 -10 L40 -18" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="28" y="4" width="18" height="5" rx="2.5" fill="#2F5B9E"/>
-<rect x="28" y="14" width="12" height="5" rx="2.5" fill="#2F5B9E"/>
+<rect x=".75" y=".75" width="878.5" height="314.5" rx="21.25" fill="none" stroke="url(#pj-edge)" stroke-width="1.5"/>
+<text x="30" y="42" class="m" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#5CC8FF">03 // PROJETO</text>
+<text x="30" y="70" class="m" font-size="11.5" letter-spacing="1.1" fill="#7089AD">WEB · EDUCAÇÃO · PHP</text>
+<text x="30" y="118" class="s" font-size="42" font-weight="800" letter-spacing="-.8" fill="url(#pj-title)">Feira ETEC 2024</text>
+<text x="30" y="152" class="s" font-size="18" font-weight="500" fill="#B9C8E0">Cadastro de visitantes da Feira de Ciências da</text>
+<text x="30" y="176" class="s" font-size="18" font-weight="500" fill="#B9C8E0">ETEC 2024, com triagem e aviso via WhatsApp.</text>
+<rect x="30" y="196" width="47" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="42" y="215.4" class="m" font-size="12.5" fill="#C4D8F3">PHP</text>
+<rect x="84" y="196" width="62" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="96" y="215.4" class="m" font-size="12.5" fill="#C4D8F3">MySQL</text>
+<rect x="153" y="196" width="99" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="165" y="215.4" class="m" font-size="12.5" fill="#C4D8F3">JavaScript</text>
+<rect x="259" y="196" width="92" height="30" rx="15" fill="#0D1B32" stroke="#24426F" stroke-width="1.2"/>
+<text x="271" y="215.4" class="m" font-size="12.5" fill="#C4D8F3">Bootstrap</text>
+<text x="30" y="250" class="m" font-size="12" fill="#8FA6C4">PHP · atualizado em fev/2025</text>
+<g>
+<rect x="30" y="262" width="200" height="40" rx="12" fill="url(#pj-btn)" stroke="#9BD0FF" stroke-width="1.3"/>
+<rect x="38" y="263.5" width="184" height="1.8" rx=".9" fill="#FFFFFF" opacity=".35"/>
+<text x="46" y="288.5" class="m" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#FFFFFF">VER REPOSITÓRIO</text>
+<g transform="translate(196.00 272.00) scale(0.8333)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.5 7H17v8.5"/></g>
 </g>
-<g opacity=".9">
-<rect x="52" y="34" width="10" height="10" rx="2.5" fill="#7DD3FC"/><rect x="66" y="34" width="10" height="10" rx="2.5" fill="#2F7DFF"/><rect x="80" y="34" width="8" height="10" rx="2.5" fill="#2F5B9E"/><rect x="52" y="48" width="10" height="10" rx="2.5" fill="#2F5B9E"/><rect x="66" y="48" width="8" height="10" rx="2.5" fill="#38BDF8"/><rect x="78" y="50" width="10" height="8" rx="2.5" fill="#7DD3FC"/>
+<g transform="translate(700 176) scale(0.92)">
+<ellipse cx="0" cy="0" rx="146" ry="108" fill="url(#pj-glow)" opacity=".85"/>
+<g transform="rotate(-9 -6 6)">
+<rect x="-128" y="-72" width="232" height="138" rx="22" fill="url(#pj-win)" stroke="#4C93FF" stroke-width="1.9"/>
+<circle cx="-128" cy="0" r="11" fill="#060A14" stroke="#4C93FF" stroke-width="1.8"/>
+<circle cx="104" cy="0" r="11" fill="#060A14" stroke="#4C93FF" stroke-width="1.8"/>
+<line x1="-74" y1="-72" x2="-74" y2="66" stroke="#2C4C80" stroke-width="1.6" stroke-dasharray="4 5"/>
+<path d="M-52 -18 L-8 -38 L36 -18 L-8 2 Z" fill="#38BDF8" opacity=".92"/>
+<path d="M-38 -10 V12 C-38 23 -25 29 -8 29 C9 29 22 23 22 12 V-10 L-8 4 Z" fill="#1D4ED8"/>
+<line x1="-8" y1="2" x2="-8" y2="36" stroke="#BAE6FD" stroke-width="2.2"/>
+<rect x="-38" y="44" width="60" height="8" rx="4" fill="#2F5B9E"/>
+<circle cx="70" cy="-22" r="16" fill="none" stroke="#7DD3FC" stroke-width="2.4"/>
+<path d="M61 -22l7 7 13 -15" fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="58" y="8" width="32" height="7" rx="3.5" fill="#2F5B9E"/>
+<rect x="58" y="22" width="22" height="7" rx="3.5" fill="#2F5B9E"/>
 </g>
-<circle cx="-66" cy="42" r="4" fill="#38BDF8"/><circle cx="-78" cy="26" r="2.5" fill="#2F7DFF"/><circle cx="-54" cy="56" r="2" fill="#7DD3FC"/>
+<g>
+<rect x="82" y="-104" width="16" height="16" rx="4" fill="#7DD3FC"/><rect x="104" y="-104" width="16" height="16" rx="4" fill="#2F7DFF"/><rect x="126" y="-104" width="10" height="16" rx="4" fill="#2F5B9E"/>
+<rect x="82" y="-82" width="16" height="16" rx="4" fill="#2F5B9E"/><rect x="104" y="-82" width="16" height="16" rx="4" fill="#38BDF8"/><rect x="122" y="-80" width="14" height="12" rx="4" fill="#7DD3FC"/>
 </g>
+<circle cx="-128" cy="74" r="5" fill="#38BDF8"/><circle cx="-146" cy="52" r="3" fill="#2F7DFF"/><circle cx="-108" cy="90" r="2.6" fill="#7DD3FC"/>
+</g>
+<text x="850" y="300" class="m" font-size="9.5" letter-spacing="1.2" fill="#4F678A" text-anchor="end">ARTE CONCEITUAL</text>
 </svg>

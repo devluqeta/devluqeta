@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 32" width="86" height="32" role="img" aria-label="SOBRE">
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="np-sobre-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D8EFF"/><stop offset="1" stop-color="#1A46B8"/></linearGradient>
+<linearGradient id="np-sobre-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".4"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".05"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".75" y=".75" width="84.5" height="30.5" rx="9.25" fill="#0B1424" stroke="#24406B" stroke-width="1.2"/>
+
+<g transform="translate(12.00 9.00) scale(0.5833)" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" color="#7DD3FC"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.6-3.7 3.4-5.8 7-5.8s6.4 2.1 7 5.8"/></g>
+<text x="33" y="20.6" class="m" font-size="12.5" font-weight="700" letter-spacing="1.15" fill="#C9DCF5">SOBRE</text>
+</svg>

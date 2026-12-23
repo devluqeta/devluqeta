@@ -1,120 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" width="640" height="620" role="img" aria-labelledby="hm-t hm-d">
-<title id="hm-t">Lucas — Desenvolvedor de Software</title>
-<desc id="hm-d">Versão para telas estreitas do cabeçalho do perfil de Lucas (@devluqeta): desenvolvedor de software, com foco em cibersegurança, suporte de TI e infraestrutura. Frase: Engenharia, interface e segurança no mesmo commit.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="hm-t hm-d">
+<title id="hm-t">Lucas — Desenvolvedor de Software | Portfólio DEVLuqeta</title>
+<desc id="hm-d">Versão mobile da abertura do portfólio de Lucas (DEVLuqeta): nome LUCAS, cargo Desenvolvedor de Software e a frase "Engenharia, interface e segurança no mesmo commit." Selos: Cibersegurança, Suporte de TI e Infra &amp; Redes.</desc>
 <style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}
 @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
 @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
 @keyframes blink{0%,45%{opacity:1}50%,100%{opacity:0}}
-@keyframes scan{0%{transform:translateX(0);opacity:0}12%{opacity:.85}82%{opacity:.85}100%{transform:translateX(520px);opacity:0}}
-.tw{animation:tw 3.8s ease-in-out infinite}.tw2{animation:tw 5.4s ease-in-out infinite}
-.float{animation:float 8s ease-in-out infinite}.pulse{animation:pulse 3.4s ease-in-out infinite}
-.blink{animation:blink 1.15s steps(1) infinite}.scan{animation:scan 6s linear infinite}
+@keyframes scan{0%{transform:translateX(0);opacity:0}12%{opacity:.85}82%{opacity:.85}100%{transform:translateX(250px);opacity:0}}
+.tw{animation:tw 3.8s ease-in-out infinite}
+.tw2{animation:tw 5.4s ease-in-out infinite}
+.float{animation:float 8s ease-in-out infinite}
+.float2{animation:float2 6.4s ease-in-out infinite}
+.pulse{animation:pulse 3.4s ease-in-out infinite}
+.blink{animation:blink 1.15s steps(1) infinite}
+.scan{animation:scan 6s linear infinite}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="hm-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070C17"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#081226"/></linearGradient>
-<radialGradient id="hm-glowA" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".4"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".12"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<linearGradient id="hm-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070C17"/><stop offset=".5" stop-color="#05080F"/><stop offset="1" stop-color="#081226"/></linearGradient>
+<radialGradient id="hm-glowA" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".44"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".13"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
 <radialGradient id="hm-glowB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#38BDF8" stop-opacity=".18"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
-<radialGradient id="hm-horizon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4C93FF" stop-opacity=".4"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="hm-horizon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4C93FF" stop-opacity=".42"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
 <linearGradient id="hm-mask" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".4" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
-<mask id="hm-floorMask"><rect x="0" y="400" width="640" height="220" fill="url(#hm-mask)"/></mask>
+<mask id="hm-floorMask"><rect x="0" y="410" width="640" height="230" fill="url(#hm-mask)"/></mask>
 <radialGradient id="hm-orb" cx=".34" cy=".28" r=".82"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".22" stop-color="#8CCBFF"/><stop offset=".52" stop-color="#2F7DFF"/><stop offset=".82" stop-color="#153A8A"/><stop offset="1" stop-color="#081A3F"/></radialGradient>
-<radialGradient id="hm-orbGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#38BDF8" stop-opacity=".45"/><stop offset=".55" stop-color="#2F7DFF" stop-opacity=".16"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
-<radialGradient id="hm-spec" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-<clipPath id="hm-orbClip"><circle cx="500" cy="128" r="64"/></clipPath>
-<clipPath id="hm-round"><rect x="0" y="0" width="640" height="620" rx="22"/></clipPath>
-<linearGradient id="hm-name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#DCEBFF"/><stop offset="1" stop-color="#7FB9FF"/></linearGradient>
-<linearGradient id="hm-role" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<radialGradient id="hm-orbGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#38BDF8" stop-opacity=".48"/><stop offset=".55" stop-color="#2F7DFF" stop-opacity=".16"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="hm-spec" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="hm-orbClip"><circle cx="528" cy="116" r="58"/></clipPath>
+<clipPath id="hm-round"><rect x="0" y="0" width="640" height="640" rx="24"/></clipPath>
+<linearGradient id="hm-name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".56" stop-color="#DCEBFF"/><stop offset="1" stop-color="#7FB9FF"/></linearGradient>
+<linearGradient id="hm-role" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FD0FF"/><stop offset="1" stop-color="#2F7DFF"/></linearGradient>
 <linearGradient id="hm-ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8" stop-opacity=".05"/><stop offset=".5" stop-color="#7DD3FC" stop-opacity=".95"/><stop offset="1" stop-color="#2F7DFF" stop-opacity=".1"/></linearGradient>
-<linearGradient id="hm-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1E3A"/><stop offset="1" stop-color="#071022"/></linearGradient>
-<linearGradient id="hm-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".8"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".55"/></linearGradient>
+<linearGradient id="hm-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2140"/><stop offset="1" stop-color="#081226"/></linearGradient>
+<linearGradient id="hm-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".85"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".6"/></linearGradient>
 <linearGradient id="hm-panelLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".5" stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+<linearGradient id="hm-topbar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1428" stop-opacity=".95"/><stop offset="1" stop-color="#070C17" stop-opacity=".4"/></linearGradient>
 <pattern id="hm-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1" fill="#31538A" opacity=".34"/></pattern>
 </defs>
 
 <g clip-path="url(#hm-round)">
-<rect x="0" y="0" width="640" height="620" fill="url(#hm-bg)"/>
-<rect x="0" y="0" width="640" height="620" fill="url(#hm-dots)" opacity=".6"/>
-<ellipse cx="510" cy="120" rx="260" ry="210" fill="url(#hm-glowA)"/>
-<ellipse cx="80" cy="620" rx="280" ry="160" fill="url(#hm-glowB)"/>
-<g mask="url(#hm-floorMask)" stroke="#3B82F6" stroke-width="1" opacity=".36">
-<line x1="320" y1="410" x2="114.2" y2="630"/><line x1="320" y1="410" x2="149.7" y2="630"/><line x1="320" y1="410" x2="185.2" y2="630"/><line x1="320" y1="410" x2="220.6" y2="630"/><line x1="320" y1="410" x2="256.1" y2="630"/><line x1="320" y1="410" x2="291.6" y2="630"/><line x1="320" y1="410" x2="327.1" y2="630"/><line x1="320" y1="410" x2="362.6" y2="630"/><line x1="320" y1="410" x2="398.1" y2="630"/><line x1="320" y1="410" x2="440.6" y2="630"/><line x1="320" y1="410" x2="490.3" y2="630"/><line x1="320" y1="410" x2="547.1" y2="630"/>
-<line x1="-40" y1="418" x2="680" y2="418"/><line x1="-40" y1="432" x2="680" y2="432"/><line x1="-40" y1="452" x2="680" y2="452"/><line x1="-40" y1="480" x2="680" y2="480"/><line x1="-40" y1="516" x2="680" y2="516"/><line x1="-40" y1="564" x2="680" y2="564"/><line x1="-40" y1="630" x2="680" y2="630"/>
-</g>
-<ellipse cx="320" cy="416" rx="280" ry="48" fill="url(#hm-horizon)" opacity=".65"/>
+<rect width="640" height="640" fill="url(#hm-bg)"/>
+<rect width="640" height="640" fill="url(#hm-dots)" opacity=".6"/>
+<ellipse cx="520" cy="110" rx="260" ry="210" fill="url(#hm-glowA)"/>
+<ellipse cx="70" cy="640" rx="280" ry="160" fill="url(#hm-glowB)"/>
+<g mask="url(#hm-floorMask)" stroke="#3B82F6" stroke-width="1" opacity=".36"><line x1="320" y1="430" x2="-315.2" y2="660"/><line x1="320" y1="430" x2="-205.7" y2="660"/><line x1="320" y1="430" x2="-96.2" y2="660"/><line x1="320" y1="430" x2="13.3" y2="660"/><line x1="320" y1="430" x2="122.9" y2="660"/><line x1="320" y1="430" x2="232.4" y2="660"/><line x1="320" y1="430" x2="341.9" y2="660"/><line x1="320" y1="430" x2="451.4" y2="660"/><line x1="320" y1="430" x2="561.0" y2="660"/><line x1="320" y1="430" x2="692.4" y2="660"/><line x1="320" y1="430" x2="845.7" y2="660"/><line x1="320" y1="430" x2="1042.9" y2="660"/><line x1="-30" y1="436" x2="670" y2="436"/><line x1="-30" y1="450" x2="670" y2="450"/><line x1="-30" y1="470" x2="670" y2="470"/><line x1="-30" y1="496" x2="670" y2="496"/><line x1="-30" y1="530" x2="670" y2="530"/><line x1="-30" y1="572" x2="670" y2="572"/><line x1="-30" y1="624" x2="670" y2="624"/></g>
+<ellipse cx="320" cy="432" rx="280" ry="46" fill="url(#hm-horizon)" opacity=".65"/>
 
-<g class="float"><circle cx="500" cy="128" r="118" fill="url(#hm-orbGlow)" class="pulse"/></g>
+<rect x="0" y="0" width="640" height="46" fill="url(#hm-topbar)"/>
+<line x1="0" y1="46" x2="640" y2="46" stroke="#182A4C" stroke-width="1"/>
+<g transform="translate(22 12) scale(0.6875)">
+<rect width="32" height="32" rx="9" fill="#2F7DFF"/>
+<path d="M0 9C0 4 4 0 9 0h14C14.5 1.6 5.6 7.6 2.2 17.5 0.8 15 0 12.1 0 9Z" fill="#FFFFFF" opacity=".22"/>
+<path d="M0 23c1.4 5 5 9 10 9h13c5 0 9-4 9-9v-1.5C28 27 24 29.5 19 29.5H12C6.5 29.5 2 27 0 23Z" fill="#071226" opacity=".45"/>
+<rect x=".8" y=".8" width="30.4" height="30.4" rx="8.4" fill="none" stroke="#BFE2FF" stroke-opacity=".7" stroke-width="1.2"/>
+<path d="M10.4 8.6V22.2H22.4" fill="none" stroke="#FFFFFF" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="22.4" cy="10.4" r="2.7" fill="#BAE6FD"/>
+</g>
+<text x="52" y="28" class="s" font-size="13" font-weight="700" fill="#EAF2FF">DEVLuqeta</text>
+<text x="126.885" y="28" class="m" font-size="11" font-weight="700" letter-spacing="1.4" fill="#7CC4FF">/ PORTFOLIO</text>
+<circle cx="588" cy="25" r="3" fill="#38BDF8" class="pulse"/>
+<text x="618" y="28.5" class="m" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#7F98BC" text-anchor="end">ONLINE</text>
+
+<g class="float"><circle cx="528" cy="116" r="96" fill="url(#hm-orbGlow)" class="pulse"/></g>
 <g>
-<animateTransform attributeName="transform" type="rotate" from="0 500 128" to="360 500 128" dur="34s" repeatCount="indefinite"/>
-<ellipse cx="500" cy="128" rx="132" ry="38" fill="none" stroke="url(#hm-ring)" stroke-width="1.4" transform="rotate(-20 500 128)"/>
-<g transform="rotate(-20 500 128)"><circle cx="632" cy="128" r="3.4" fill="#7DD3FC"/><circle cx="632" cy="128" r="8" fill="#38BDF8" opacity=".22"/></g>
+<animateTransform attributeName="transform" type="rotate" from="0 528 116" to="360 528 116" dur="34s" repeatCount="indefinite"/>
+<ellipse cx="528" cy="116" rx="110" ry="32" fill="none" stroke="url(#hm-ring)" stroke-width="1.4" transform="rotate(-20 528 116)"/>
+<g transform="rotate(-20 528 116)"><circle cx="638" cy="116" r="3.2" fill="#7DD3FC"/><circle cx="638" cy="116" r="7.5" fill="#38BDF8" opacity=".22"/></g>
 </g>
 <g>
-<animateTransform attributeName="transform" type="rotate" from="360 500 128" to="0 500 128" dur="25s" repeatCount="indefinite"/>
-<ellipse cx="500" cy="128" rx="110" ry="30" fill="none" stroke="url(#hm-ring)" stroke-width="1.2" opacity=".7" transform="rotate(25 500 128)"/>
+<animateTransform attributeName="transform" type="rotate" from="360 528 116" to="0 528 116" dur="25s" repeatCount="indefinite"/>
+<ellipse cx="528" cy="116" rx="90" ry="25" fill="none" stroke="url(#hm-ring)" stroke-width="1.2" opacity=".7" transform="rotate(25 528 116)"/>
 </g>
 <g class="float">
-<circle cx="500" cy="128" r="64" fill="url(#hm-orb)"/>
+<circle cx="528" cy="116" r="58" fill="url(#hm-orb)"/>
 <g clip-path="url(#hm-orbClip)" fill="none" stroke="#E0F2FF" stroke-opacity=".16" stroke-width="1.1">
-<ellipse cx="500" cy="128" rx="22" ry="64"/><ellipse cx="500" cy="128" rx="46" ry="64"/>
-<ellipse cx="500" cy="128" rx="64" ry="10"/><ellipse cx="500" cy="96" rx="55" ry="8"/><ellipse cx="500" cy="160" rx="55" ry="8"/>
+<ellipse cx="528" cy="116" rx="20" ry="58"/><ellipse cx="528" cy="116" rx="42" ry="58"/>
+<ellipse cx="528" cy="116" rx="58" ry="9"/><ellipse cx="528" cy="87" rx="50" ry="7.5"/><ellipse cx="528" cy="145" rx="50" ry="7.5"/>
 </g>
-<ellipse cx="480" cy="102" rx="22" ry="14" fill="url(#hm-spec)" transform="rotate(-28 480 102)"/>
+<ellipse cx="509" cy="92" rx="20" ry="12.5" fill="url(#hm-spec)" transform="rotate(-28 509 92)"/>
 </g>
-<circle cx="500" cy="128" r="64" fill="none" stroke="#BAE6FD" stroke-opacity=".35" stroke-width="1.1"/>
+<circle cx="528" cy="116" r="58" fill="none" stroke="#BAE6FD" stroke-opacity=".35" stroke-width="1.1"/>
+<circle cx="528" cy="116" r="112" fill="none" stroke="#2F7DFF" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="2 8"/>
 
-<g transform="translate(418 64)" class="float" style="animation-delay:-3s">
-<polygon points="0,-14 12.1,-7 0,0 -12.1,-7" fill="#2F7DFF" fill-opacity=".32" stroke="#7DD3FC" stroke-width="1.1"/>
-<polygon points="-12.1,-7 0,0 0,14 -12.1,7" fill="#1D4ED8" fill-opacity=".34" stroke="#4C93FF" stroke-width="1"/>
-<polygon points="12.1,-7 0,0 0,14 12.1,7" fill="#0A1E3F" fill-opacity=".7" stroke="#4C93FF" stroke-width="1"/>
+<g transform="translate(446 76)" class="float" style="animation-delay:-2s">
+<polygon points="0,-16 13.856,-8 0,0 -13.856,-8" fill="#2F7DFF" fill-opacity=".34" stroke="#7DD3FC" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="-13.856,-8 0,0 0,16 -13.856,8" fill="#1D4ED8" fill-opacity=".38" stroke="#4C93FF" stroke-width="1.05" stroke-linejoin="round"/>
+<polygon points="13.856,-8 0,0 0,16 13.856,8" fill="#0A1E3F" fill-opacity=".78" stroke="#4C93FF" stroke-width="1.05" stroke-linejoin="round"/>
 </g>
-<circle cx="424" cy="58" r="1.8" fill="#7DD3FC" opacity="0.5"/><circle cx="568" cy="44" r="2" fill="#7DD3FC" opacity="0.5"/><circle cx="606" cy="148" r="1.6" fill="#7DD3FC" opacity="0.5"/><circle cx="420" cy="196" r="1.5" fill="#7DD3FC" opacity="0.45"/><circle cx="588" cy="236" r="2" fill="#7DD3FC" opacity="0.5"/><circle cx="398" cy="96" r="1.3" fill="#7DD3FC" opacity="0.5"/><circle cx="546" cy="232" r="1.4" fill="#7DD3FC" opacity="0.45"/><circle cx="612" cy="88" r="1.3" fill="#7DD3FC" opacity="0.5"/><circle cx="456" cy="246" r="1.2" fill="#7DD3FC" opacity="0.4"/><circle cx="614" cy="300" r="1.4" fill="#7DD3FC" opacity="0.4"/><circle cx="258" cy="470" r="1.3" fill="#7DD3FC" opacity="0.3"/><circle cx="330" cy="588" r="1.4" fill="#7DD3FC" opacity="0.35"/>
-<g class="tw" style="animation-delay:-.5s"><circle cx="438" cy="84" r="2.2" fill="#BAE6FD"/><circle cx="438" cy="84" r="5.50" fill="#38BDF8" opacity=".14"/></g><g class="tw2" style="animation-delay:-1.8s"><circle cx="592" cy="64" r="1.9" fill="#BAE6FD"/><circle cx="592" cy="64" r="4.75" fill="#38BDF8" opacity=".14"/></g><g class="tw" style="animation-delay:-2.6s"><circle cx="606" cy="204" r="2.1" fill="#BAE6FD"/><circle cx="606" cy="204" r="5.25" fill="#38BDF8" opacity=".14"/></g><g class="tw2" style="animation-delay:-1.2s"><circle cx="410" cy="148" r="1.9" fill="#BAE6FD"/><circle cx="410" cy="148" r="4.75" fill="#38BDF8" opacity=".14"/></g><g class="tw" style="animation-delay:-3.2s"><circle cx="566" cy="288" r="1.8" fill="#BAE6FD"/><circle cx="566" cy="288" r="4.50" fill="#38BDF8" opacity=".14"/></g>
+<g transform="translate(593 268)" class="float2" style="animation-delay:-4s">
+<polygon points="0,-11 9.526,-5.5 0,0 -9.526,-5.5" fill="#2F7DFF" fill-opacity=".34" stroke="#7DD3FC" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="-9.526,-5.5 0,0 0,11 -9.526,5.5" fill="#1D4ED8" fill-opacity=".38" stroke="#4C93FF" stroke-width="1.05" stroke-linejoin="round"/>
+<polygon points="9.526,-5.5 0,0 0,11 9.526,5.5" fill="#0A1E3F" fill-opacity=".78" stroke="#4C93FF" stroke-width="1.05" stroke-linejoin="round"/>
+</g>
+
+<circle cx="436" cy="62" r="1.8" fill="#7DD3FC" opacity="0.5"/><circle cx="590" cy="42" r="1.8" fill="#7DD3FC" opacity="0.5"/><circle cx="612" cy="176" r="1.6" fill="#7DD3FC" opacity="0.5"/><circle cx="444" cy="168" r="1.4" fill="#7DD3FC" opacity="0.45"/><circle cx="606" cy="236" r="1.8" fill="#7DD3FC" opacity="0.5"/><circle cx="412" cy="102" r="1.3" fill="#7DD3FC" opacity="0.5"/><circle cx="576" cy="286" r="1.6" fill="#7DD3FC" opacity="0.45"/><circle cx="618" cy="96" r="1.3" fill="#7DD3FC" opacity="0.5"/><circle cx="468" cy="236" r="1.2" fill="#7DD3FC" opacity="0.4"/><circle cx="604" cy="414" r="1.4" fill="#7DD3FC" opacity="0.4"/><g class="tw" style="animation-delay:-.5s"><circle cx="432" cy="82" r="2.2" fill="#BAE6FD"/><circle cx="432" cy="82" r="5.50" fill="#38BDF8" opacity=".14"/></g><g class="tw2" style="animation-delay:-1.8s"><circle cx="604" cy="64" r="1.9" fill="#BAE6FD"/><circle cx="604" cy="64" r="4.75" fill="#38BDF8" opacity=".14"/></g><g class="tw" style="animation-delay:-2.6s"><circle cx="608" cy="208" r="2.1" fill="#BAE6FD"/><circle cx="608" cy="208" r="5.25" fill="#38BDF8" opacity=".14"/></g><g class="tw2" style="animation-delay:-1.2s"><circle cx="422" cy="150" r="1.9" fill="#BAE6FD"/><circle cx="422" cy="150" r="4.75" fill="#38BDF8" opacity=".14"/></g><g class="tw" style="animation-delay:-3.2s"><circle cx="566" cy="286" r="1.8" fill="#BAE6FD"/><circle cx="566" cy="286" r="4.50" fill="#38BDF8" opacity=".14"/></g><g class="tw2" style="animation-delay:-2.1s"><circle cx="450" cy="280" r="1.7" fill="#BAE6FD"/><circle cx="450" cy="280" r="4.25" fill="#38BDF8" opacity=".14"/></g>
+
+<circle cx="34" cy="88" r="7.5" fill="#38BDF8" opacity=".18" class="pulse"/>
+<circle cx="34" cy="88" r="3" fill="#38BDF8"/>
+<text x="46" y="92.5" class="m" font-size="12.5" font-weight="700" letter-spacing="2" fill="#7DD3FC">// PORTFOLIO · SOFTWARE &amp; SEGURANÇA</text>
+
+<text x="31" y="200" class="s" font-size="116" font-weight="800" letter-spacing="5" fill="#12336B" opacity=".8">LUCAS</text>
+<text x="28.5" y="195.5" class="s" font-size="116" font-weight="800" letter-spacing="5" fill="#1B4EA3" opacity=".9">LUCAS</text>
+<text x="26" y="191" class="s" font-size="116" font-weight="800" letter-spacing="5" fill="url(#hm-name)">LUCAS</text>
+
+<rect x="28" y="222" width="34" height="4" rx="2" fill="#38BDF8"/>
+<text x="72" y="231" class="m" font-size="18" font-weight="600" letter-spacing=".8" fill="#9FC4F0">@devluqeta</text>
+
+<text x="28" y="282" class="s" font-size="27.5" font-weight="800" letter-spacing="1.2" fill="#F1F5F9">DESENVOLVEDOR <tspan fill="url(#hm-role)">DE SOFTWARE</tspan></text>
+<text x="28" y="316" class="s" font-size="20" font-weight="500" fill="#C3D3EA">Engenharia, interface e segurança</text>
+<text x="28" y="341" class="s" font-size="20" font-weight="500" fill="#C3D3EA">no mesmo commit.</text>
 
 <g>
-<circle cx="44" cy="45" r="8" fill="#38BDF8" opacity=".18" class="pulse"/>
-<circle cx="44" cy="45" r="3.4" fill="#38BDF8"/>
-<text x="58" y="50" class="m" font-size="15" font-weight="700" letter-spacing="2" fill="#7DD3FC">// DEVLuqeta · PERFIL</text>
-</g>
-
-<text x="32" y="160" class="s" font-size="104" font-weight="800" letter-spacing="6" fill="#12336B" opacity=".75">LUCAS</text>
-<text x="29.5" y="155" class="s" font-size="104" font-weight="800" letter-spacing="6" fill="#1B4EA3" opacity=".85">LUCAS</text>
-<text x="27" y="150" class="s" font-size="104" font-weight="800" letter-spacing="6" fill="url(#hm-name)">LUCAS</text>
-
-<rect x="30" y="183" width="36" height="4" rx="2" fill="#38BDF8"/>
-<text x="78" y="192" class="m" font-size="19" font-weight="600" letter-spacing=".8" fill="#9FC4F0">@devluqeta</text>
-
-<text x="30" y="250" class="s" font-size="29" font-weight="700" letter-spacing="1.5" fill="#F1F5F9">DESENVOLVEDOR</text>
-<text x="30" y="284" class="s" font-size="29" font-weight="700" letter-spacing="1.5" fill="url(#hm-role)">DE SOFTWARE</text>
-<text x="30" y="330" class="s" font-size="22" font-weight="500" fill="#C3D3EA">Engenharia, interface e segurança</text>
-<text x="30" y="357" class="s" font-size="22" font-weight="500" fill="#C3D3EA">no mesmo commit.</text>
-
-<g>
-<rect x="30" y="398" width="184" height="34" rx="17" fill="#0B1A33" fill-opacity=".85" stroke="#2A4D86" stroke-width="1.3"/>
-<circle cx="48" cy="415" r="3.2" fill="#38BDF8"/>
-<text x="60" y="420" class="m" font-size="15" font-weight="700" letter-spacing="1.1" fill="#D4E5FB">CIBERSEGURANÇA</text>
+<rect x="28" y="372" width="146" height="32" rx="16" fill="#0B1A33" fill-opacity=".86" stroke="#2A4D86" stroke-width="1.3"/>
+<circle cx="45" cy="388" r="3" fill="#38BDF8"/>
+<text x="55" y="392.4" class="m" font-size="12.5" font-weight="700" letter-spacing=".9" fill="#D4E5FB">CIBERSEGURANÇA</text>
 </g><g>
-<rect x="238" y="398" width="174" height="34" rx="17" fill="#0B1A33" fill-opacity=".85" stroke="#2A4D86" stroke-width="1.3"/>
-<circle cx="256" cy="415" r="3.2" fill="#7DD3FC"/>
-<text x="268" y="420" class="m" font-size="15" font-weight="700" letter-spacing="1.1" fill="#D4E5FB">SUPORTE DE TI</text>
+<rect x="226" y="372" width="138" height="32" rx="16" fill="#0B1A33" fill-opacity=".86" stroke="#2A4D86" stroke-width="1.3"/>
+<circle cx="243" cy="388" r="3" fill="#7DD3FC"/>
+<text x="253" y="392.4" class="m" font-size="12.5" font-weight="700" letter-spacing=".9" fill="#D4E5FB">SUPORTE DE TI</text>
 </g><g>
-<rect x="30" y="444" width="214" height="34" rx="17" fill="#0B1A33" fill-opacity=".85" stroke="#2A4D86" stroke-width="1.3"/>
-<circle cx="48" cy="461" r="3.2" fill="#4C93FF"/>
-<text x="60" y="466" class="m" font-size="15" font-weight="700" letter-spacing="1.1" fill="#D4E5FB">INFRA &amp; REDES</text>
+<rect x="28" y="412" width="180" height="32" rx="16" fill="#0B1A33" fill-opacity=".86" stroke="#2A4D86" stroke-width="1.3"/>
+<circle cx="45" cy="428" r="3" fill="#4C93FF"/>
+<text x="55" y="432.4" class="m" font-size="12.5" font-weight="700" letter-spacing=".9" fill="#D4E5FB">INFRA &amp; REDES</text>
 </g>
 
 <g>
-<rect x="30" y="504" width="580" height="82" rx="13" fill="url(#hm-panel)" fill-opacity=".93" stroke="#2C4F8A" stroke-width="1.3"/>
-<circle cx="46" cy="520" r="2.8" fill="#38BDF8"/><circle cx="56" cy="520" r="2.8" fill="#2F7DFF"/><circle cx="66" cy="520" r="2.8" fill="#1E3A6E"/>
-<text x="596" y="523" class="m" font-size="9.5" fill="#6F8FBF" text-anchor="end">devluqeta · perfil</text>
-<line x1="40" y1="530" x2="600" y2="530" stroke="#1F3A66" stroke-width="1"/>
-<text x="46" y="551" class="m" font-size="12" fill="#7DD3FC">$ status --now</text>
-<rect x="155" y="541" width="6" height="12" fill="#38BDF8" class="blink"/>
-<text x="46" y="572" class="s" font-size="14" font-weight="600" fill="#DCE9FB">construindo · estudando · protegendo</text>
-<rect x="40" y="533" width="40" height="2" rx="1" fill="url(#hm-panelLine)" class="scan" opacity=".8"/>
-</g>
+<rect x="28" y="468" width="584" height="98" rx="13" fill="url(#hm-panel)" fill-opacity=".94" stroke="#2C4F8A" stroke-width="1.3"/>
+<circle cx="45" cy="486" r="2.8" fill="#38BDF8"/><circle cx="56" cy="486" r="2.8" fill="#2F7DFF"/><circle cx="67" cy="486" r="2.8" fill="#1E3A6E"/>
+<text x="598" y="489" class="m" font-size="9.8" fill="#6F8FBF" text-anchor="end">devluqeta — sessão</text>
+<line x1="40" y1="498" x2="600" y2="498" stroke="#1F3A66" stroke-width="1"/>
+<text x="46" y="521" class="m" font-size="12.5" fill="#7DD3FC">$ status --now</text>
+<rect x="155" y="509" width="6.5" height="13" fill="#38BDF8" class="blink"/>
+<text x="46" y="546" class="s" font-size="15.5" font-weight="600" fill="#DCE9FB">construindo · estudando · protegendo</text>
+<rect x="40" y="501" width="44" height="2" rx="1" fill="url(#hm-panelLine)" class="scan" opacity=".8"/>
 </g>
 
-<rect x=".75" y=".75" width="638.5" height="618.5" rx="21.25" fill="none" stroke="url(#hm-edge)" stroke-width="1.5"/>
+<line x1="20" y1="598" x2="620" y2="598" stroke="#1A2C4E" stroke-width="1"/>
+<text x="28" y="620" class="m" font-size="10.5" font-weight="700" letter-spacing="1.3" fill="#7DD3FC">↓ SCROLL</text>
+<text x="104.4" y="620" class="m" font-size="10.5" letter-spacing="1" fill="#5E7699">EXPLORE O PORTFÓLIO</text>
+<text x="612" y="620" class="m" font-size="9.5" letter-spacing="1" fill="#5E7699" text-anchor="end">ENGINEERING · INTERFACE · SECURITY</text>
+</g>
+
+<rect x=".75" y=".75" width="638.5" height="638.5" rx="23.25" fill="none" stroke="url(#hm-edge)" stroke-width="1.5"/>
 </svg>

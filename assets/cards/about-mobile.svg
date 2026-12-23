@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 976" width="640" height="976" role="img" aria-labelledby="t d">
+<title id="t">Sobre — identidade, atuação, interesses e foco</title>
+<desc id="d">Sobre Lucas (DEVLuqeta) — versão mobile. Identidade: LUCAS, @devluqeta, Desenvolvedor de Software. Formação: Técnico em Desenvolvimento de Sistemas (ETEC), Engenharia de Software (UNINTER, cursando) e Direito (UNIFEV, cursando). Atuação: Suporte de TI (Web, Desktop, Automação e Infraestrutura). Interesses: Cibersegurança, Engenharia de Software, Direito Digital, LGPD e Infraestrutura Linux. Foco: Cabra, Feed jurídico (TRF3, STJ e STF) e estudos em cibersegurança.</desc>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="am-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="am-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="am-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="am-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<radialGradient id="am-aura2" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".12"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+<pattern id="am-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="am-clip"><rect x="0" y="0" width="640" height="976" rx="22"/></clipPath>
+</defs>
+<defs>
+<radialGradient id="ab-orb" cx=".34" cy=".28" r=".82"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".24" stop-color="#8CCBFF"/><stop offset=".55" stop-color="#2F7DFF"/><stop offset=".85" stop-color="#153A8A"/><stop offset="1" stop-color="#081A3F"/></radialGradient>
+<radialGradient id="ab-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#38BDF8" stop-opacity=".45"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+</defs>
+<defs><linearGradient id="ab-name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".56" stop-color="#DCEBFF"/><stop offset="1" stop-color="#7FB9FF"/></linearGradient></defs>
+<g clip-path="url(#am-clip)">
+<rect x="0" y="0" width="640" height="976" fill="url(#am-bg)"/>
+<rect x="0" y="0" width="640" height="976" fill="url(#am-aura)"/>
+<rect x="0" y="0" width="640" height="976" fill="url(#am-aura2)"/>
+<rect x="0" y="0" width="640" height="976" fill="url(#am-dots)" opacity=".5"/>
+<rect x="0" y="0" width="640" height="2" fill="url(#am-top)" opacity=".9"/>
+<path d="M21 11V21H11" fill="none" stroke="#4C93FF" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+<path d="M619 965V955H629" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+</g>
+<rect x=".75" y=".75" width="638.5" height="974.5" rx="21.25" fill="none" stroke="url(#am-edge)" stroke-width="1.5"/>
+<text x="28" y="38" class="m" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">01 // SOBRE</text>
+<text x="852" y="38" class="m" font-size="12" letter-spacing="1" fill="#7089AD" text-anchor="end">PERFIL // 2026</text>
+
+<text x="28" y="76" class="s" font-size="27" font-weight="700" fill="#F8FAFC">Quem está por trás do código</text>
+<line x1="28" y1="92" x2="852" y2="92" stroke="#1B2C4B" stroke-width="1" opacity="1"/>
+<g>
+
+<rect x="26" y="102" width="588" height="320" rx="20" fill="#0A162B"/>
+<rect x="26.5" y="102.5" width="587" height="319" rx="19.5" fill="none" stroke="#24406C" stroke-opacity="1" stroke-width="1.2"/>
+
+</g>
+<text x="46" y="129" class="m" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#4C93FF">01</text>
+<text x="70" y="129" class="m" font-size="12.5" font-weight="700" letter-spacing="1.7" fill="#93B9EC">IDENTIDADE</text>
+<g transform="translate(574.00 117.00) scale(0.5833)" fill="none" stroke="#4C93FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#4C93FF"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.6-3.7 3.4-5.8 7-5.8s6.4 2.1 7 5.8"/></g>
+<line x1="46" y1="140" x2="594" y2="140" stroke="#1C3054" stroke-width="1"/>
+<circle cx="526" cy="174" r="44" fill="url(#ab-glow)"/>
+<circle cx="526" cy="174" r="27" fill="url(#ab-orb)"/>
+<ellipse cx="526" cy="174" rx="43" ry="12" fill="none" stroke="#7DD3FC" stroke-opacity=".65" stroke-width="1.2" transform="rotate(-20 526 174)"/>
+<circle cx="564" cy="162" r="2.6" fill="#BAE6FD"/>
+<text x="42" y="230" class="s" font-size="70" font-weight="800" letter-spacing="4" fill="#12336B" opacity=".8">LUCAS</text>
+<text x="39" y="225" class="s" font-size="70" font-weight="800" letter-spacing="4" fill="#1B4EA3" opacity=".9">LUCAS</text>
+<text x="36" y="220" class="s" font-size="70" font-weight="800" letter-spacing="4" fill="url(#ab-name)">LUCAS</text>
+<text x="46" y="254" class="m" font-size="17" font-weight="600" letter-spacing=".8" fill="#9FC4F0">@devluqeta</text>
+<rect x="44" y="270" width="552" height="1" fill="#1C3054"/>
+<text x="46" y="296" class="m" font-size="11.5" font-weight="700" letter-spacing="1.7" fill="#5E8FCB">FORMAÇÃO</text>
+<g>
+<circle cx="53" cy="323" r="3" fill="#38BDF8"/>
+<text x="66" y="328" class="s" font-size="17" font-weight="500" fill="#C9DBF2">Técnico em Desenvolvimento de Sistemas — ETEC</text>
+</g><g>
+<circle cx="53" cy="349" r="3" fill="#4C93FF"/>
+<text x="66" y="354" class="s" font-size="17" font-weight="500" fill="#C9DBF2">Engenharia de Software — UNINTER (cursando)</text>
+</g><g>
+<circle cx="53" cy="375" r="3" fill="#7CC4FF"/>
+<text x="66" y="380" class="s" font-size="17" font-weight="500" fill="#C9DBF2">Direito — UNIFEV (cursando)</text>
+</g>
+<line x1="44" y1="390" x2="596" y2="390" stroke="#1C3054" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="46" y="408" class="m" font-size="11.5" letter-spacing="1.6" fill="#5E7699">ETEC · UNINTER · UNIFEV</text>
+<g>
+
+<rect x="26" y="434" width="588" height="154" rx="20" fill="#0A162B"/>
+<rect x="26.5" y="434.5" width="587" height="153" rx="19.5" fill="none" stroke="#24406C" stroke-opacity="1" stroke-width="1.2"/>
+
+</g>
+<text x="46" y="461" class="m" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#4C93FF">02</text>
+<text x="70" y="461" class="m" font-size="12.5" font-weight="700" letter-spacing="1.7" fill="#93B9EC">ATUAÇÃO</text>
+<g transform="translate(574.00 449.00) scale(0.5833)" fill="none" stroke="#4C93FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#4C93FF"><rect x="3" y="7.2" width="18" height="12.8" rx="2.4"/><path d="M8.5 7.2V5.6A2 2 0 0 1 10.5 3.6h3a2 2 0 0 1 2 2v1.6M3 12.6h18"/></g>
+<line x1="46" y1="472" x2="594" y2="472" stroke="#1C3054" stroke-width="1"/>
+<g transform="translate(46.00 482.00) scale(1.0000)" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#7DD3FC"><rect x="3" y="7.2" width="18" height="12.8" rx="2.4"/><path d="M8.5 7.2V5.6A2 2 0 0 1 10.5 3.6h3a2 2 0 0 1 2 2v1.6M3 12.6h18"/></g>
+<text x="80" y="501" class="s" font-size="26" font-weight="700" fill="#F8FAFC">Suporte de TI</text>
+<text x="80" y="523" class="s" font-size="15" font-weight="500" fill="#A9BDD9">código, interface e infraestrutura no mesmo fluxo</text>
+<g><rect x="46" y="534" width="70" height="32" rx="10" fill="#0D1A30" stroke="#24406F" stroke-width="1.25"/>
+<g transform="translate(56.00 541.50) scale(0.7083)" fill="none" stroke="#BFE0FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#BFE0FF"><circle cx="12" cy="12" r="8.5"/><ellipse cx="12" cy="12" rx="3.6" ry="8.5"/><path d="M3.5 12h17"/></g>
+<text x="79" y="555.1" class="s" font-size="15" font-weight="600" fill="#EEF5FF">Web</text></g>
+<g><rect x="123" y="534" width="103" height="32" rx="10" fill="#0D1A30" stroke="#24406F" stroke-width="1.25"/>
+<g transform="translate(133.00 541.50) scale(0.7083)" fill="none" stroke="#BFE0FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#BFE0FF"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/></g>
+<text x="156" y="555.1" class="s" font-size="15" font-weight="600" fill="#EEF5FF">Desktop</text></g>
+<g><rect x="233" y="534" width="119" height="32" rx="10" fill="#0D1A30" stroke="#24406F" stroke-width="1.25"/>
+<g transform="translate(243.00 541.50) scale(0.7083)" fill="none" stroke="#BFE0FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#BFE0FF"><path d="M13 2.5 4.8 13.6H10l-1 7.9 8.2-11.1H12Z"/></g>
+<text x="266" y="555.1" class="s" font-size="15" font-weight="600" fill="#EEF5FF">Automação</text></g>
+<g><rect x="359" y="534" width="138" height="32" rx="10" fill="#0D1A30" stroke="#24406F" stroke-width="1.25"/>
+<g transform="translate(369.00 541.50) scale(0.7083)" fill="none" stroke="#BFE0FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#BFE0FF"><circle cx="12" cy="4.6" r="2.2"/><circle cx="5" cy="19.2" r="2.2"/><circle cx="12" cy="19.2" r="2.2"/><circle cx="19" cy="19.2" r="2.2"/><path d="M12 6.8v5.2M5 17v-3.2h14V17M12 12v4.8"/></g>
+<text x="392" y="555.1" class="s" font-size="15" font-weight="600" fill="#EEF5FF">Infraestrutura</text></g>
+<g>
+
+<rect x="26" y="600" width="588" height="168" rx="20" fill="#0A162B"/>
+<rect x="26.5" y="600.5" width="587" height="167" rx="19.5" fill="none" stroke="#24406C" stroke-opacity="1" stroke-width="1.2"/>
+
+</g>
+<text x="46" y="627" class="m" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#4C93FF">03</text>
+<text x="70" y="627" class="m" font-size="12.5" font-weight="700" letter-spacing="1.7" fill="#93B9EC">INTERESSES</text>
+<g transform="translate(574.00 615.00) scale(0.5833)" fill="none" stroke="#4C93FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#4C93FF"><path d="M12 2.5 14.2 9.8 21.5 12 14.2 14.2 12 21.5 9.8 14.2 2.5 12 9.8 9.8Z"/></g>
+<line x1="46" y1="638" x2="594" y2="638" stroke="#1C3054" stroke-width="1"/>
+<g>
+<circle cx="53" cy="660" r="2.8" fill="#38BDF8"/>
+<text x="66" y="665" class="s" font-size="16.5" font-weight="500" fill="#C9DBF2">Cibersegurança</text>
+</g><g>
+<circle cx="53" cy="682" r="2.8" fill="#4C93FF"/>
+<text x="66" y="687" class="s" font-size="16.5" font-weight="500" fill="#C9DBF2">Engenharia de Software</text>
+</g><g>
+<circle cx="53" cy="704" r="2.8" fill="#7CC4FF"/>
+<text x="66" y="709" class="s" font-size="16.5" font-weight="500" fill="#C9DBF2">Direito Digital</text>
+</g><g>
+<circle cx="53" cy="726" r="2.8" fill="#38BDF8"/>
+<text x="66" y="731" class="s" font-size="16.5" font-weight="500" fill="#C9DBF2">LGPD</text>
+</g><g>
+<circle cx="53" cy="748" r="2.8" fill="#4C93FF"/>
+<text x="66" y="753" class="s" font-size="16.5" font-weight="500" fill="#C9DBF2">Infraestrutura Linux</text>
+</g>
+<g>
+
+<rect x="26" y="780" width="588" height="170" rx="20" fill="#0A162B"/>
+<rect x="26.5" y="780.5" width="587" height="169" rx="19.5" fill="none" stroke="#24406C" stroke-opacity="1" stroke-width="1.2"/>
+
+</g>
+<text x="46" y="807" class="m" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#4C93FF">04</text>
+<text x="70" y="807" class="m" font-size="12.5" font-weight="700" letter-spacing="1.7" fill="#93B9EC">FOCO</text>
+<g transform="translate(574.00 795.00) scale(0.5833)" fill="none" stroke="#4C93FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#4C93FF"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></g>
+<line x1="46" y1="818" x2="594" y2="818" stroke="#1C3054" stroke-width="1"/>
+<g>
+<circle cx="53" cy="838" r="3.2" fill="#38BDF8"/>
+<circle cx="53" cy="838" r="7" fill="#38BDF8" opacity=".16"/>
+<text x="68" y="843" class="s" font-size="16.5" font-weight="700" fill="#EAF2FF">Cabra</text>
+<text x="68" y="861" class="m" font-size="12" fill="#7F98BC">desktop de IA</text>
+</g><g>
+<circle cx="53" cy="874" r="3.2" fill="#38BDF8"/>
+<circle cx="53" cy="874" r="7" fill="#38BDF8" opacity=".16"/>
+<text x="68" y="879" class="s" font-size="16.5" font-weight="700" fill="#EAF2FF">Feed jurídico</text>
+<text x="68" y="897" class="m" font-size="12" fill="#7F98BC">TRF3 · STJ · STF</text>
+</g><g>
+<circle cx="53" cy="910" r="3.2" fill="#38BDF8"/>
+<circle cx="53" cy="910" r="7" fill="#38BDF8" opacity=".16"/>
+<text x="68" y="915" class="s" font-size="16.5" font-weight="700" fill="#EAF2FF">Cibersegurança</text>
+<text x="68" y="933" class="m" font-size="12" fill="#7F98BC">estudos atuais</text>
+</g>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 728" width="640" height="728" role="img" aria-labelledby="t d">
+<title id="t">Dashboard — linguagens e atividade</title>
+<desc id="d">Insights do GitHub de devluqeta (mobile): linguagens por bytes de código nos 14 repositórios públicos — TypeScript 51,0%, CSS 25,9%, PHP 9,6%, HTML 5,9%, JavaScript 4,9%, Outros 2,6%. Atividade mensal (jan – dez 2026): jan 3, fev 3, mar 32, abr 23, mai 7, jun 14, jul 22, ago 10, set 7, out 41, nov 24, dez 186. Mês mais ativo: dez; pico diário de 61 em 15 dez.</desc>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="dj-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="dj-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="dj-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="dj-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<radialGradient id="dj-aura2" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".11"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+<pattern id="dj-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="dj-clip"><rect x="0" y="0" width="640" height="728" rx="22"/></clipPath>
+</defs>
+<defs>
+<linearGradient id="ac-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA8FF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+<linearGradient id="ac-hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset=".45" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<linearGradient id="ac-base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".5" stop-color="#4C93FF" stop-opacity=".8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="langshine-44" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#dj-clip)">
+<rect x="0" y="0" width="640" height="728" fill="url(#dj-bg)"/>
+<rect x="0" y="0" width="640" height="728" fill="url(#dj-aura)"/>
+<rect x="0" y="0" width="640" height="728" fill="url(#dj-aura2)"/>
+<rect x="0" y="0" width="640" height="728" fill="url(#dj-dots)" opacity=".5"/>
+<rect x="0" y="0" width="640" height="2" fill="url(#dj-top)" opacity=".9"/>
+<path d="M21 11V21H11" fill="none" stroke="#4C93FF" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+<path d="M619 717V707H629" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+</g>
+<rect x=".75" y=".75" width="638.5" height="726.5" rx="21.25" fill="none" stroke="url(#dj-edge)" stroke-width="1.5"/>
+<text x="28" y="38" class="m" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">GITHUB // INSIGHTS</text>
+<text x="852" y="38" class="m" font-size="12" letter-spacing="1" fill="#7089AD" text-anchor="end">14 REPOS COM CÓDIGO</text>
+
+<text x="28" y="76" class="s" font-size="26" font-weight="700" fill="#F8FAFC">Linguagens &amp; atividade</text>
+<line x1="28" y1="90" x2="852" y2="90" stroke="#1B2C4B" stroke-width="1"/>
+
+<rect x="26" y="104" width="588" height="286" rx="18" fill="#0A162B"/>
+<rect x="26.5" y="104.5" width="587" height="285" rx="17.5" fill="none" stroke="#233F6B" stroke-width="1.2"/>
+<text x="44" y="132" class="m" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#5CC8FF">LINGUAGENS // VOLUME DE CÓDIGO</text>
+<g clip-path="url(#langbar-44)"><rect x="44.00" y="146" width="279.28" height="22" fill="#7CC4FF"/><rect x="325.78" y="146" width="140.56" height="22" fill="#3B82F6"/><rect x="468.84" y="146" width="50.60" height="22" fill="#2563EB"/><rect x="521.94" y="146" width="29.93" height="22" fill="#60A5FA"/><rect x="554.37" y="146" width="24.52" height="22" fill="#1D4ED8"/><rect x="581.40" y="146" width="14.60" height="22" fill="#3F4F6B"/><rect x="44" y="146" width="552" height="8.8" fill="url(#langshine-44)"/></g>
+<clipPath id="langbar-44"><rect x="44" y="146" width="552" height="22" rx="11"/></clipPath>
+<g>
+<rect x="44" y="181" width="11" height="11" rx="3" fill="#7CC4FF"/>
+<text x="62" y="192" class="s" font-size="17.5" font-weight="600" fill="#F1F5F9">TypeScript</text>
+<text x="179" y="191" class="m" font-size="11" fill="#5E7699">1,12 MB</text>
+<text x="596" y="192" class="m" font-size="15.5" font-weight="700" fill="#9BD8FF" text-anchor="end">51,0%</text>
+</g><g>
+<rect x="44" y="211.5" width="11" height="11" rx="3" fill="#3B82F6"/>
+<text x="62" y="222.5" class="s" font-size="17.5" font-weight="600" fill="#F1F5F9">CSS</text>
+<text x="106.9" y="221.5" class="m" font-size="11" fill="#5E7699">581,0 KB</text>
+<text x="596" y="222.5" class="m" font-size="15.5" font-weight="700" fill="#9BD8FF" text-anchor="end">25,9%</text>
+</g><g>
+<rect x="44" y="242" width="11" height="11" rx="3" fill="#2563EB"/>
+<text x="62" y="253" class="s" font-size="17.5" font-weight="600" fill="#F1F5F9">PHP</text>
+<text x="106.9" y="252" class="m" font-size="11" fill="#5E7699">215,7 KB</text>
+<text x="596" y="253" class="m" font-size="15.5" font-weight="700" fill="#9BD8FF" text-anchor="end">9,6%</text>
+</g><g>
+<rect x="44" y="272.5" width="11" height="11" rx="3" fill="#60A5FA"/>
+<text x="62" y="283.5" class="s" font-size="17.5" font-weight="600" fill="#F1F5F9">HTML</text>
+<text x="117.2" y="282.5" class="m" font-size="11" fill="#5E7699">131,7 KB</text>
+<text x="596" y="283.5" class="m" font-size="15.5" font-weight="700" fill="#9BD8FF" text-anchor="end">5,9%</text>
+</g><g>
+<rect x="44" y="303" width="11" height="11" rx="3" fill="#1D4ED8"/>
+<text x="62" y="314" class="s" font-size="17.5" font-weight="600" fill="#F1F5F9">JavaScript</text>
+<text x="179" y="313" class="m" font-size="11" fill="#5E7699">109,8 KB</text>
+<text x="596" y="314" class="m" font-size="15.5" font-weight="700" fill="#9BD8FF" text-anchor="end">4,9%</text>
+</g><g>
+<rect x="44" y="333.5" width="11" height="11" rx="3" fill="#3F4F6B"/>
+<text x="62" y="344.5" class="s" font-size="17.5" font-weight="600" fill="#F1F5F9">Outros (5)</text>
+<text x="179" y="343.5" class="m" font-size="11" fill="#5E7699">59,3 KB</text>
+<text x="596" y="344.5" class="m" font-size="15.5" font-weight="700" fill="#A9BDD9" text-anchor="end">2,6%</text>
+</g>
+<text x="44" y="373" class="m" font-size="10.5" fill="#4F678A">Outros: Hack, C#, SCSS, Python, Dart · total 2,19 MB</text>
+
+<rect x="26" y="402" width="588" height="300" rx="18" fill="#0A162B"/>
+<rect x="26.5" y="402.5" width="587" height="299" rx="17.5" fill="none" stroke="#233F6B" stroke-width="1.2"/>
+<text x="44" y="430" class="m" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#5CC8FF">ATIVIDADE // CONTRIBUIÇÕES POR MÊS</text>
+<line x1="44" y1="579.0" x2="596" y2="579.0" stroke="#1E3357" stroke-width="1" stroke-dasharray="3 6"/><line x1="44" y1="546.0" x2="596" y2="546.0" stroke="#1E3357" stroke-width="1" stroke-dasharray="3 6"/><line x1="44" y1="513.0" x2="596" y2="513.0" stroke="#1E3357" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="44" y1="612" x2="596" y2="612" stroke="url(#ac-base)" stroke-width="1.4"/>
+<g>
+
+<path d="M53.0 612 V612.0 Q53.0 607.0 58.0 607.0 H76.0 Q81.0 607.0 81.0 612.0 V612 Z" fill="url(#ac-bar)"/>
+<text x="67.0" y="600.0" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">3</text>
+<text x="67.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">jan</text>
+</g><g>
+
+<path d="M99.0 612 V612.0 Q99.0 607.0 104.0 607.0 H122.0 Q127.0 607.0 127.0 612.0 V612 Z" fill="url(#ac-bar)"/>
+<text x="113.0" y="600.0" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">3</text>
+<text x="113.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">fev</text>
+</g><g>
+
+<path d="M145.0 612 V594.3 Q145.0 589.3 150.0 589.3 H168.0 Q173.0 589.3 173.0 594.3 V612 Z" fill="url(#ac-bar)"/>
+<text x="159.0" y="582.3" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">32</text>
+<text x="159.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">mar</text>
+</g><g>
+
+<path d="M191.0 612 V600.7 Q191.0 595.7 196.0 595.7 H214.0 Q219.0 595.7 219.0 600.7 V612 Z" fill="url(#ac-bar)"/>
+<text x="205.0" y="588.7" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">23</text>
+<text x="205.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">abr</text>
+</g><g>
+
+<path d="M237.0 612 V612.0 Q237.0 607.0 242.0 607.0 H260.0 Q265.0 607.0 265.0 612.0 V612 Z" fill="url(#ac-bar)"/>
+<text x="251.0" y="600.0" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">7</text>
+<text x="251.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">mai</text>
+</g><g>
+
+<path d="M283.0 612 V607.1 Q283.0 602.1 288.0 602.1 H306.0 Q311.0 602.1 311.0 607.1 V612 Z" fill="url(#ac-bar)"/>
+<text x="297.0" y="595.1" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">14</text>
+<text x="297.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">jun</text>
+</g><g>
+
+<path d="M329.0 612 V601.4 Q329.0 596.4 334.0 596.4 H352.0 Q357.0 596.4 357.0 601.4 V612 Z" fill="url(#ac-bar)"/>
+<text x="343.0" y="589.4" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">22</text>
+<text x="343.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">jul</text>
+</g><g>
+
+<path d="M375.0 612 V609.9 Q375.0 604.9 380.0 604.9 H398.0 Q403.0 604.9 403.0 609.9 V612 Z" fill="url(#ac-bar)"/>
+<text x="389.0" y="597.9" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">10</text>
+<text x="389.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">ago</text>
+</g><g>
+
+<path d="M421.0 612 V612.0 Q421.0 607.0 426.0 607.0 H444.0 Q449.0 607.0 449.0 612.0 V612 Z" fill="url(#ac-bar)"/>
+<text x="435.0" y="600.0" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">7</text>
+<text x="435.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">set</text>
+</g><g>
+
+<path d="M467.0 612 V587.9 Q467.0 582.9 472.0 582.9 H490.0 Q495.0 582.9 495.0 587.9 V612 Z" fill="url(#ac-bar)"/>
+<text x="481.0" y="575.9" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">41</text>
+<text x="481.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">out</text>
+</g><g>
+
+<path d="M513.0 612 V600.0 Q513.0 595.0 518.0 595.0 H536.0 Q541.0 595.0 541.0 600.0 V612 Z" fill="url(#ac-bar)"/>
+<text x="527.0" y="588.0" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">24</text>
+<text x="527.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">nov</text>
+</g><g>
+<rect x="556.0" y="477.0" width="34" height="135.0" rx="7" fill="#2F7DFF" opacity=".14"/>
+<path d="M559.0 612 V485.0 Q559.0 480.0 564.0 480.0 H582.0 Q587.0 480.0 587.0 485.0 V612 Z" fill="url(#ac-hot)"/>
+<text x="573.0" y="473.0" class="m" font-size="12.5" font-weight="700" fill="#D6EEFF" text-anchor="middle">186</text>
+<text x="573.0" y="634" class="m" font-size="13" font-weight="700" fill="#7DD3FC" text-anchor="middle">dez</text>
+</g>
+<line x1="44" y1="652" x2="596" y2="652" stroke="#1B2E50" stroke-width="1"/>
+<text x="44" y="672" class="s" font-size="13.5" fill="#9FB3D1">Mês mais ativo: <tspan font-weight="700" fill="#E2ECFA">dez (186)</tspan></text>
+<text x="596" y="672" class="m" font-size="11.5" fill="#7DD3FC" text-anchor="end">pico: 61 em 15 dez</text>
+</svg>

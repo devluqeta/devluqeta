@@ -1,132 +1,139 @@
-<div align="center">
+<a id="home" name="home"></a>
+
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/banners/hero-mobile.svg">
-    <img src="assets/banners/hero.svg" width="1080" alt="Lucas — Desenvolvedor de Software. Engenharia, interface e segurança no mesmo commit. Foco em cibersegurança, suporte de TI e infraestrutura.">
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/banners/hero-mobile.svg">
+    <img src="assets/banners/hero.svg" width="880" alt="Abertura do portfólio de Lucas (DEVLuqeta): nome LUCAS em destaque, cargo Desenvolvedor de Software e a frase 'Engenharia, interface e segurança no mesmo commit.' Selos: Cibersegurança, Suporte de TI e Infra &amp; Redes. Ilustração com esfera 3D, anéis orbitais, grade em perspectiva, cubos e painel de status.">
   </picture>
-</div>
-
-<p align="center">
-  <a href="#-sobre"><kbd>Sobre</kbd></a>
-  <a href="#-stack"><kbd>Stack</kbd></a>
-  <a href="#-projetos"><kbd>Projetos</kbd></a>
-  <a href="#-estatísticas"><kbd>Estatísticas</kbd></a>
-  <a href="#-contribuições"><kbd>Contribuições</kbd></a>
-  <a href="#-formação"><kbd>Formação</kbd></a>
-  <a href="#-contato"><kbd>Contato</kbd></a>
-</p>
-
-## <img src="assets/icons/sobre.svg" width="24" height="24" alt=""> Sobre
-
-Desenvolvedor de software em formação, com atuação em **suporte de TI** e foco em **cibersegurança**. Trabalho na interseção entre código, interface e infraestrutura: construo aplicações web e ferramentas desktop, automatizo processos e mantenho sistemas funcionando.
-
-<table>
-  <tr>
-    <td><b>Quem sou</b></td>
-    <td>Lucas — estudante de Engenharia de Software (UNINTER) e de Direito (UNIFEV), com formação técnica em Desenvolvimento de Sistemas (ETEC). Atuação em Suporte de TI.</td>
-  </tr>
-  <tr>
-    <td><b>O que construo</b></td>
-    <td>Aplicações web com PHP, JavaScript e MySQL; ferramentas desktop com Electron, React e TypeScript; automações com Node.js e GitHub Actions.</td>
-  </tr>
-  <tr>
-    <td><b>Em foco agora</b></td>
-    <td>Cibersegurança, infraestrutura Linux e redes. Evoluindo o <b>Cabra</b> (centro de controle desktop para IA, MIT) e o <b>feed público de notícias jurídicas</b>.</td>
-  </tr>
-  <tr>
-    <td><b>Como penso</b></td>
-    <td>Software precisa resolver o problema, ser legível, seguro para o contexto e bem acabado na interface.</td>
-  </tr>
-</table>
-
-## <img src="assets/icons/stack.svg" width="24" height="24" alt=""> Stack
-
-Tecnologias com as quais trabalho e estudo, agrupadas por onde entram no fluxo. A base principal é **HTML, CSS, JavaScript, PHP e MySQL** em nível intermediário; **Python, C#, React Native, Flutter e Dart** aparecem em nível básico, em estudo e primeiros projetos.
-
-<div align="center">
-  <img src="assets/cards/stack-desenvolvimento.svg" width="640" alt="Stack de desenvolvimento: HTML5, CSS3, JavaScript, TypeScript, PHP, MySQL, Node.js, Python (básico), C# (básico), React, Electron, Tailwind CSS, Bootstrap, React Native (básico), Flutter (básico), Dart (básico), Git, GitHub, GitHub Actions, Vite, Vitest, Composer e npm.">
-  <br>
-  <img src="assets/cards/stack-sistemas-redes.svg" width="640" alt="Sistemas, redes e segurança: Windows (administração), Debian (server), Ubuntu (desktop e server), Kali Linux, Parrot OS, MikroTik RouterOS, firewall, VLAN (básico), NAT, cibersegurança, LGPD e direito digital.">
-</div>
-
-## <img src="assets/icons/projetos.svg" width="24" height="24" alt=""> Projetos
-
-Três projetos que representam o que construo: produto desktop, automação de dados e sistema web. Os cards leem dados reais do repositório — linguagem, licença, versão e última atualização.
-
-<p align="center">
-  <a href="https://github.com/devluqeta/cabra"><img src="assets/cards/project-cabra.svg" width="640" alt="Cabra — centro de controle desktop para provedores, modelos, cotas, agentes e mascotes de IA. Electron, React, TypeScript, Vite e licença MIT."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/devluqeta/noticias-juridicas-feed"><img src="assets/cards/project-noticias-juridicas-feed.svg" width="640" alt="Notícias Jurídicas — coleta automática e publicação em JSON das notícias oficiais do TRF3, STJ e STF, com Node.js, TypeScript e Cheerio."></a>
+  <a href="#home"><img src="assets/icons/nav-home.svg" width="78" height="32" alt="Home"></a>&nbsp;&nbsp;<a href="#sobre"><img src="assets/icons/nav-sobre.svg" width="86" height="32" alt="Sobre"></a>&nbsp;&nbsp;<a href="#stack"><img src="assets/icons/nav-stack.svg" width="86" height="32" alt="Stack"></a>&nbsp;&nbsp;<a href="#projetos"><img src="assets/icons/nav-projetos.svg" width="110" height="32" alt="Projetos"></a>&nbsp;&nbsp;<a href="#estatisticas"><img src="assets/icons/nav-estatisticas.svg" width="142" height="32" alt="Estatísticas"></a>&nbsp;&nbsp;<a href="#contato"><img src="assets/icons/nav-contato.svg" width="102" height="32" alt="Contato"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/devluqeta/Feira-Etec"><img src="assets/cards/project-feira-etec.svg" width="640" alt="Feira ETEC 2024 — sistema de cadastro de visitantes da Feira de Ciências da ETEC, com PHP, MySQL, JavaScript e Bootstrap."></a>
+  <sub><b>LUCAS</b> — Desenvolvedor de Software · Suporte de TI · Cibersegurança · <i>“Engenharia, interface e segurança no mesmo commit.”</i></sub>
 </p>
 
-**Também públicos:**
-
-- **Sistemas web (PHP):** [rh-system](https://github.com/devluqeta/rh-system) · [seu-carrinho](https://github.com/devluqeta/seu-carrinho) · [SistemaDeLogin](https://github.com/devluqeta/SistemaDeLogin) · [LojaVirtual](https://github.com/devluqeta/LojaVirtual) · [MiniLoja](https://github.com/devluqeta/MiniLoja) · [password-manager](https://github.com/devluqeta/password-manager) · [teste-login](https://github.com/devluqeta/teste-login)
-- **Desktop e scripts:** [ControleDeVendas](https://github.com/devluqeta/ControleDeVendas) (C#) · [Calculadora-Simples](https://github.com/devluqeta/Calculadora-Simples) (Dart) · [DespesasPy](https://github.com/devluqeta/DespesasPy) (Python)
-- **Front-end:** [controle-estoque](https://github.com/devluqeta/controle-estoque)
-
-## <img src="assets/icons/estatisticas.svg" width="24" height="24" alt=""> Estatísticas
-
-Números reais, puxados do GitHub e gerados neste repositório por GitHub Actions — **sem serviços de terceiros e sem valores fixos no Markdown**.
-
-<div align="center">
-  <img src="assets/cards/stat-overview.svg" width="640" alt="Visão geral do GitHub: total de contribuições nos últimos 12 meses, commits públicos, dias ativos, maior sequência de contribuições e repositórios públicos.">
-  <br>
-  <img src="assets/cards/stat-languages.svg" width="640" alt="Distribuição de linguagens por bytes de código nos repositórios públicos.">
-  <br>
-  <img src="assets/cards/stat-activity.svg" width="640" alt="Gráfico de contribuições mês a mês nos últimos 12 meses, com pico diário e dias ativos.">
-</div>
+<a id="sobre" name="sobre"></a>
 
 <p align="center">
-  <sub>Atualização automática diária pelo workflow <a href=".github/workflows/stats.yml"><code>stats.yml</code></a> · fontes: API REST/GraphQL do GitHub e gráfico público de contribuições.</sub>
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/about-mobile.svg">
+    <img src="assets/cards/about.svg" width="880" alt="Sobre Lucas: IDENTIDADE — LUCAS, @devluqeta, Desenvolvedor de Software; formação: Técnico em Desenvolvimento de Sistemas (ETEC), Engenharia de Software (UNINTER, cursando) e Direito (UNIFEV, cursando). ATUAÇÃO — Suporte de TI, com Web, Desktop, Automação e Infraestrutura. INTERESSES — Cibersegurança, Engenharia de Software, Direito Digital, LGPD e Infraestrutura Linux. FOCO — Cabra (desktop de IA), Feed jurídico (TRF3, STJ e STF) e estudos em cibersegurança.">
+  </picture>
 </p>
 
-## <img src="assets/icons/contribuicoes.svg" width="24" height="24" alt=""> Contribuições
+<p align="center">
+  <sub>Lucas — estudante de Engenharia de Software (UNINTER) e Direito (UNIFEV), técnico em Desenvolvimento de Sistemas (ETEC), atuando em Suporte de TI.</sub>
+</p>
 
-<div align="center">
+<a id="stack" name="stack"></a>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/stack-mobile.svg">
+    <img src="assets/cards/stack.svg" width="880" alt="Painel de tecnologias em seis módulos: Desenvolvimento (TypeScript, JavaScript, PHP, HTML5, CSS3, Python básico, C# básico, Dart básico), Frontend (React, Tailwind CSS, Bootstrap, Flutter básico, React Native básico), Backend (Node.js, PHP, Electron), Banco de dados (MySQL), Ferramentas (Git, GitHub, GitHub Actions, Vite, Vitest, Composer, npm, XAMPP) e Infraestrutura &amp; redes (Windows, Debian, Ubuntu, Kali Linux, Parrot OS, MikroTik RouterOS, Firewall, VLAN básico, NAT, Cibersegurança, LGPD).">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Base principal: HTML, CSS, JavaScript, PHP e MySQL (intermediário) · Python, C#, React Native, Flutter e Dart (básico) · Windows, Linux, redes e firewall.</sub>
+</p>
+
+<a id="projetos" name="projetos"></a>
+
+<p align="center">
+  <a href="https://github.com/devluqeta/cabra">
+    <picture>
+      <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/project-cabra-mobile.svg">
+      <img src="assets/cards/project-cabra.svg" width="880" alt="Projeto em destaque: Cabra — centro de controle desktop para provedores, modelos, cotas, agentes e mascotes de IA. Tecnologias: Electron, React, TypeScript, Vite e Tailwind CSS. Indicadores reais do repositório (linguagem, licença, versão e última atualização). Capa em arte conceitual vetorial.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/captures/cabra-dashboard-mobile.jpg">
+    <img src="assets/captures/cabra-dashboard.jpg" width="880" alt="Captura real do Cabra (tema escuro): painel operacional com provedores de IA, cotas, requisições, tokens e custo observado.">
+  </picture>
+</p>
+
+<p align="center">
+  <sub><b>Cabra</b> — centro de controle desktop para provedores, modelos, cotas e agentes de IA · <b>captura real</b> do app acima · <a href="https://github.com/devluqeta/cabra">devluqeta/cabra ↗</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/devluqeta/noticias-juridicas-feed">
+    <picture>
+      <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/project-noticias-juridicas-feed-mobile.svg">
+      <img src="assets/cards/project-noticias-juridicas-feed.svg" width="880" alt="Projeto: Notícias Jurídicas — coleta automática e publicação em JSON das notícias oficiais do TRF3, STJ e STF. Tecnologias: Node.js, TypeScript, Cheerio e GitHub Actions. Indicadores reais do repositório (linguagem e última atualização). Capa em arte conceitual vetorial.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub><b>Notícias Jurídicas</b> — feed público automatizado com notícias oficiais do TRF3, STJ e STF · <a href="https://github.com/devluqeta/noticias-juridicas-feed">devluqeta/noticias-juridicas-feed ↗</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/devluqeta/Feira-Etec">
+    <picture>
+      <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/project-feira-etec-mobile.svg">
+      <img src="assets/cards/project-feira-etec.svg" width="880" alt="Projeto: Feira ETEC 2024 — sistema de cadastro de visitantes da Feira de Ciências da ETEC 2024, com triagem e aviso via WhatsApp. Tecnologias: PHP, MySQL, JavaScript e Bootstrap. Indicadores reais do repositório (linguagem e última atualização). Capa em arte conceitual vetorial.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub><b>Feira ETEC 2024</b> — cadastro de visitantes da Feira de Ciências da ETEC, com triagem e aviso via WhatsApp · <a href="https://github.com/devluqeta/Feira-Etec">devluqeta/Feira-Etec ↗</a></sub>
+</p>
+
+<p align="center">
+  <sub><b>Também públicos</b> · <a href="https://github.com/devluqeta/rh-system">rh-system</a> · <a href="https://github.com/devluqeta/seu-carrinho">seu-carrinho</a> · <a href="https://github.com/devluqeta/SistemaDeLogin">SistemaDeLogin</a> · <a href="https://github.com/devluqeta/LojaVirtual">LojaVirtual</a> · <a href="https://github.com/devluqeta/MiniLoja">MiniLoja</a> · <a href="https://github.com/devluqeta/password-manager">password-manager</a> · <a href="https://github.com/devluqeta/teste-login">teste-login</a> · <a href="https://github.com/devluqeta/ControleDeVendas">ControleDeVendas</a> · <a href="https://github.com/devluqeta/Calculadora-Simples">Calculadora-Simples</a> · <a href="https://github.com/devluqeta/DespesasPy">DespesasPy</a> · <a href="https://github.com/devluqeta/controle-estoque">controle-estoque</a></sub>
+</p>
+
+<a id="estatisticas" name="estatisticas"></a>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/dashboard-metrics-mobile.svg">
+    <img src="assets/cards/dashboard-metrics.svg" width="880" alt="Dashboard de métricas do perfil no GitHub: total de contribuições nos últimos 12 meses, gráfico mensal, repositórios públicos, estrelas, seguidores, commits públicos, dias ativos e maior sequência de contribuições.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/dashboard-insights-mobile.svg">
+    <img src="assets/cards/dashboard-insights.svg" width="880" alt="Dashboard de insights: distribuição das linguagens por bytes de código nos repositórios públicos e gráfico de contribuições mês a mês, com mês mais ativo e pico diário.">
+  </picture>
+</p>
+
+<a id="contribuicoes" name="contribuicoes"></a>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/devluqeta/devluqeta/output/github-contribution-grid-snake-dark.svg" width="880" alt="Animação da cobrinha percorrendo o gráfico de contribuições de devluqeta">
+    <img src="https://raw.githubusercontent.com/devluqeta/devluqeta/output/github-contribution-grid-snake-dark.svg" width="880" alt="Painel de contribuições com a cobrinha percorrendo o gráfico de contribuições de devluqeta; cada célula representa um dia de contribuição, do azul mais claro ao mais forte.">
   </picture>
-</div>
-
-<p align="center">
-  <sub>Cada célula é um dia de contribuição. A animação é gerada diariamente e publicada no branch <a href="https://github.com/devluqeta/devluqeta/tree/output"><code>output</code></a> por GitHub Actions.</sub>
-</p>
-
-## <img src="assets/icons/formacao.svg" width="24" height="24" alt=""> Formação
-
-<table>
-  <tr>
-    <td><b>Formação</b></td>
-    <td>Técnico em Desenvolvimento de Sistemas — ETEC<br>Engenharia de Software — UNINTER (cursando)<br>Direito — UNIFEV (cursando)</td>
-  </tr>
-  <tr>
-    <td><b>Atuação</b></td>
-    <td>Suporte de TI</td>
-  </tr>
-  <tr>
-    <td><b>Interesses</b></td>
-    <td>Cibersegurança · Direito digital · LGPD · Infraestrutura Linux</td>
-  </tr>
-</table>
-
-## <img src="assets/icons/contato.svg" width="24" height="24" alt=""> Contato
-
-<p align="center">
-  <a href="https://github.com/devluqeta"><img src="assets/cards/contact.svg" width="640" alt="Contato pelo GitHub: github.com/devluqeta"></a>
 </p>
 
 <p align="center">
-  <sub>Canal oficial para colaborações, propostas e trocas técnicas.</sub>
+  <sub>Dados reais do GitHub · cards e cobrinha atualizados diariamente por GitHub Actions · <a href=".github/workflows/stats.yml"><code>stats.yml</code></a> e <a href=".github/workflows/snake.yml"><code>snake.yml</code></a> · snake publicada no branch <a href="https://github.com/devluqeta/devluqeta/tree/output"><code>output</code></a></sub>
 </p>
 
-<div align="center">
-  <sub>Perfil, identidade visual e automações projetados e mantidos por Lucas · dados gerados neste repositório via GitHub Actions.</sub>
-</div>
+<a id="contato" name="contato"></a>
+
+<p align="center">
+  <a href="https://github.com/devluqeta">
+    <picture>
+      <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/devluqeta/devluqeta/main/assets/cards/contact-cta-mobile.svg">
+      <img src="assets/cards/contact-cta.svg" width="880" alt="Rodapé de contato: 'Vamos construir algo juntos?' com botão para github.com/devluqeta, o canal oficial para colaborações, propostas e trocas técnicas.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>© 2026 Lucas · DEVLuqeta · <a href="https://github.com/devluqeta">github.com/devluqeta ↗</a></sub>
+</p>

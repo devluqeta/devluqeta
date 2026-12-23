@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img" aria-labelledby="t d">
+<title id="t">Contato — Vamos construir algo juntos?</title>
+<desc id="d">Chamada final para contato: &quot;Vamos construir algo juntos?&quot; com botão para github.com/devluqeta, o canal oficial. Rodapé: LUCAS · DEVLuqeta, © 2026, feito com SVG, dados reais e GitHub Actions.</desc>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
+<defs>
+<linearGradient id="cm-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
+<linearGradient id="cm-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C93FF" stop-opacity=".7"/><stop offset=".45" stop-color="#1C2F52"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="cm-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7DFF" stop-opacity="0"/><stop offset=".4" stop-color="#7DD3FC"/><stop offset=".6" stop-color="#38BDF8"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="cm-aura" cx=".88" cy="0" r=".85"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".22"/><stop offset=".55" stop-color="#1D4ED8" stop-opacity=".06"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<radialGradient id="cm-aura2" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".12"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+<pattern id="cm-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#2E4B7C" opacity=".42"/></pattern>
+<clipPath id="cm-clip"><rect x="0" y="0" width="640" height="440" rx="22"/></clipPath>
+</defs>
+<defs>
+<radialGradient id="ct-orb2" cx=".34" cy=".28" r=".82"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".24" stop-color="#8CCBFF"/><stop offset=".55" stop-color="#2F7DFF"/><stop offset=".85" stop-color="#153A8A"/><stop offset="1" stop-color="#081A3F"/></radialGradient>
+<radialGradient id="ct-glow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2F7DFF" stop-opacity=".4"/><stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/></radialGradient>
+<linearGradient id="ct-btn2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D8EFF"/><stop offset="1" stop-color="#1A46B8"/></linearGradient>
+<linearGradient id="ct-head2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FD0FF"/><stop offset="1" stop-color="#2F7DFF"/></linearGradient>
+</defs>
+<g clip-path="url(#cm-clip)">
+<rect x="0" y="0" width="640" height="440" fill="url(#cm-bg)"/>
+<rect x="0" y="0" width="640" height="440" fill="url(#cm-aura)"/>
+<rect x="0" y="0" width="640" height="440" fill="url(#cm-aura2)"/>
+<rect x="0" y="0" width="640" height="440" fill="url(#cm-dots)" opacity=".5"/>
+<rect x="0" y="0" width="640" height="2" fill="url(#cm-top)" opacity=".9"/>
+<path d="M21 11V21H11" fill="none" stroke="#4C93FF" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+<path d="M619 429V419H629" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+</g>
+<rect x=".75" y=".75" width="638.5" height="438.5" rx="21.25" fill="none" stroke="url(#cm-edge)" stroke-width="1.5"/>
+<circle cx="560" cy="96" r="130" fill="url(#ct-glow2)" opacity=".7"/>
+<circle cx="588" cy="104" r="46" fill="url(#ct-orb2)" opacity=".92"/>
+<ellipse cx="588" cy="104" rx="76" ry="20" fill="none" stroke="#7DD3FC" stroke-opacity=".45" stroke-width="1.2" transform="rotate(-20 588 104)"/>
+
+<text x="26" y="38" class="m" font-size="13" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">05 // CONTATO</text>
+<line x1="26" y1="54" x2="614" y2="54" stroke="#1B2C4B" stroke-width="1"/>
+<text x="26" y="122" class="s" font-size="44" font-weight="800" letter-spacing="-1" fill="#F8FAFC">Vamos construir</text>
+<text x="26" y="170" class="s" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#ct-head2)">algo juntos?</text>
+<text x="27" y="196" class="s" font-size="14.5" font-weight="500" fill="#A9BDD9">Colaborações, propostas e trocas técnicas.</text>
+
+<rect x="26" y="204" width="588" height="62" rx="17" fill="url(#ct-btn2)" stroke="#9BD0FF" stroke-width="1.4"/>
+<rect x="36" y="205.5" width="568" height="2" rx="1" fill="#FFFFFF" opacity=".35"/>
+<g transform="translate(46.00 222.00) scale(1.0417)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#FFFFFF"><circle cx="12" cy="12" r="8.5"/><ellipse cx="12" cy="12" rx="3.6" ry="8.5"/><path d="M3.5 12h17"/></g>
+<text x="82" y="242" class="m" font-size="19" font-weight="700" letter-spacing=".3" fill="#FFFFFF">github.com/devluqeta</text>
+<g transform="translate(570.00 222.00) scale(1.0417)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#FFFFFF"><path d="M7 17 17 7M8.5 7H17v8.5"/></g>
+
+<line x1="26" y1="306" x2="614" y2="306" stroke="#1B2C4B" stroke-width="1"/>
+<g transform="translate(26 322) scale(0.7500)">
+<rect width="32" height="32" rx="9" fill="#2F7DFF"/>
+<path d="M0 9C0 4 4 0 9 0h14C14.5 1.6 5.6 7.6 2.2 17.5 0.8 15 0 12.1 0 9Z" fill="#FFFFFF" opacity=".22"/>
+<path d="M0 23c1.4 5 5 9 10 9h13c5 0 9-4 9-9v-1.5C28 27 24 29.5 19 29.5H12C6.5 29.5 2 27 0 23Z" fill="#071226" opacity=".45"/>
+<rect x=".8" y=".8" width="30.4" height="30.4" rx="8.4" fill="none" stroke="#BFE2FF" stroke-opacity=".7" stroke-width="1.2"/>
+<path d="M10.4 8.6V22.2H22.4" fill="none" stroke="#FFFFFF" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="22.4" cy="10.4" r="2.7" fill="#BAE6FD"/>
+</g>
+<text x="58" y="339" class="s" font-size="14" font-weight="700" fill="#EAF2FF">LUCAS <tspan class="m" font-size="11" font-weight="500" fill="#7F98BC" dx="6">· DEVLuqeta</tspan></text>
+<text x="614" y="339" class="m" font-size="10.5" letter-spacing="1" fill="#5E7699" text-anchor="end">© 2026</text>
+<text x="320" y="380" class="m" font-size="10.5" letter-spacing="1" fill="#5E7699" text-anchor="middle">FEITO COM SVG, DADOS REAIS E GITHUB ACTIONS</text>
+<text x="320" y="404" class="m" font-size="10.5" letter-spacing="1" fill="#4C6284" text-anchor="middle">OBRIGADO PELA VISITA</text>
+</svg>
