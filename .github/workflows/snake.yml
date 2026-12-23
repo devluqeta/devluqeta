@@ -42,13 +42,13 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#1D4ED8&color_dots=#E8EEF7,#C7DCFF,#7FB2FF,#2F82F0,#0B3D91
 
       - name: Emoldurar cobrinha em painel visual
-        run: node .github/scripts/frame-snake.mjs dist
+        run: node .github/scripts/frame-snake.mjs dist framed
 
       - name: Publicar no branch output
         uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: framed
           jekyll: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

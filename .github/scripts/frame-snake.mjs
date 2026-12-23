@@ -4,20 +4,25 @@
  * portfólio do perfil: cabeçalho, legenda de intensidade, moldura, grade de pontos
  * e rodapé — em variantes para tema escuro e tema claro.
  *
- * Entrada : <dir>/github-contribution-grid-snake-dark.svg
- *           <dir>/github-contribution-grid-snake.svg
- * Saída   : os mesmos arquivos, sobrescritos de forma atômica (tmp + rename).
+ * Entrada : <inDir>/github-contribution-grid-snake-dark.svg
+ *           <inDir>/github-contribution-grid-snake.svg
+ * Saída   : <outDir>/... (padrão: mesmo diretório da entrada), escrita atômica (tmp + rename).
  *
- * Uso: node .github/scripts/frame-snake.mjs [dir=dist]
+ * Uso: node .github/scripts/frame-snake.mjs [inDir=dist] [outDir=inDir]
  *
- * Se a entrada já estiver emoldurada (marcador data-framed="snake-panel"), nada é alterado.
- * Em caso de erro, o script termina com código 1 e preserva os arquivos existentes.
+ * No workflow, o snk (ação Docker) grava "dist/" como root; por isso a saída vai para
+ * outro diretório ("framed/"), que o runner cria e o deploy publica.
+ *
+ * Se a entrada já estiver emoldurada (marcador data-framed="snake-panel"), ela é apenas
+ * copiada quando outDir for diferente de inDir. Em caso de erro, o script termina com
+ * código 1 e preserva os arquivos existentes.
  */
 
-import { readFile, writeFile, rename, unlink } from 'node:fs/promises';
+import { readFile, writeFile, rename, unlink, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
-const DIR = path.resolve(process.argv[2] || 'dist');
+const IN_DIR = path.resolve(process.argv[2] || 'dist');
+const OUT_DIR = path.resolve(process.argv[3] || process.argv[2] || 'dist');
 const FILES = [
   { name: 'github-contribution-grid-snake-dark.svg', theme: 'dark' },
   { name: 'github-contribution-grid-snake.svg', theme: 'light' },
@@ -104,12 +109,19 @@ ${inner}
 }
 
 async function main() {
+  await mkdir(OUT_DIR, { recursive: true });
+  const sameDir = path.resolve(IN_DIR) === path.resolve(OUT_DIR);
   const outputs = [];
   for (const file of FILES) {
-    const full = path.join(DIR, file.name);
-    const raw = await readFile(full, 'utf8');
+    const src = path.join(IN_DIR, file.name);
+    const dest = path.join(OUT_DIR, file.name);
+    const raw = await readFile(src, 'utf8');
     if (raw.includes('data-framed="snake-panel"')) {
-      console.log(`${file.name}: já está emoldurado, mantendo.`);
+      if (sameDir) {
+        console.log(`${file.name}: já está emoldurado, mantendo.`);
+        continue;
+      }
+      outputs.push({ dest, panel: raw, name: file.name, label: 'já estava emoldurado, copiado' });
       continue;
     }
     const inner = unwrapSnake(raw, file.name);
@@ -117,19 +129,23 @@ async function main() {
     const panel = buildPanel(inner, file.theme);
     if (!panel.startsWith('<svg') || !panel.trimEnd().endsWith('</svg>')) throw new Error(`${file.name}: painel inválido`);
     if (/undefined|NaN/.test(panel)) throw new Error(`${file.name}: valor inválido no painel`);
-    outputs.push({ full, panel, name: file.name });
+    outputs.push({ dest, panel, name: file.name, label: 'emoldurado' });
   }
 
-  for (const { full, panel, name } of outputs) {
-    const tmp = `${full}.framed.tmp`;
+  for (const { dest, panel, name, label } of outputs) {
+    const tmp = `${dest}.framed.tmp`;
     await writeFile(tmp, panel, 'utf8');
-    try {
-      await rename(tmp, full);
-    } catch {
-      await unlink(full).catch(() => {});
-      await rename(tmp, full);
+    if (sameDir) {
+      try {
+        await rename(tmp, dest);
+      } catch {
+        await unlink(dest).catch(() => {});
+        await rename(tmp, dest);
+      }
+    } else {
+      await rename(tmp, dest);
     }
-    console.log(`${name}: emoldurado (${Buffer.byteLength(panel, 'utf8')} bytes)`);
+    console.log(`${name}: ${label} (${Buffer.byteLength(panel, 'utf8')} bytes) -> ${path.relative(process.cwd(), dest) || dest}`);
   }
 }
 
