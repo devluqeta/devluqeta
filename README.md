@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="#home"><img src="assets/icons/nav-home.svg" width="78" height="32" alt="Home"></a>&nbsp;&nbsp;<a href="#sobre"><img src="assets/icons/nav-sobre.svg" width="86" height="32" alt="Sobre"></a>&nbsp;&nbsp;<a href="#stack"><img src="assets/icons/nav-stack.svg" width="86" height="32" alt="Stack"></a>&nbsp;&nbsp;<a href="#projetos"><img src="assets/icons/nav-projetos.svg" width="110" height="32" alt="Projetos"></a>&nbsp;&nbsp;<a href="#estatisticas"><img src="assets/icons/nav-estatisticas.svg" width="142" height="32" alt="Estatísticas"></a>&nbsp;&nbsp;<a href="#contato"><img src="assets/icons/nav-contato.svg" width="102" height="32" alt="Contato"></a>
+  <a href="#user-content-home"><img src="assets/icons/nav-home.svg" width="78" height="32" alt="Home"></a>&nbsp;&nbsp;<a href="#user-content-sobre"><img src="assets/icons/nav-sobre.svg" width="86" height="32" alt="Sobre"></a>&nbsp;&nbsp;<a href="#user-content-stack"><img src="assets/icons/nav-stack.svg" width="86" height="32" alt="Stack"></a>&nbsp;&nbsp;<a href="#user-content-projetos"><img src="assets/icons/nav-projetos.svg" width="110" height="32" alt="Projetos"></a>&nbsp;&nbsp;<a href="#user-content-estatisticas"><img src="assets/icons/nav-estatisticas.svg" width="142" height="32" alt="Estatísticas"></a>&nbsp;&nbsp;<a href="#user-content-contato"><img src="assets/icons/nav-contato.svg" width="102" height="32" alt="Contato"></a>
 </p>
 
 <p align="center">
