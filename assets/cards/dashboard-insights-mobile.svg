@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 728" width="640" height="728" role="img" aria-labelledby="t d">
 <title id="t">Dashboard — linguagens e atividade</title>
-<desc id="d">Insights do GitHub de devluqeta (mobile): linguagens por bytes de código nos 14 repositórios públicos — TypeScript 51,0%, CSS 25,9%, PHP 9,6%, HTML 5,9%, JavaScript 4,9%, Outros 2,6%. Atividade mensal (jan – dez 2026): jan 3, fev 3, mar 32, abr 23, mai 7, jun 14, jul 22, ago 10, set 7, out 41, nov 24, dez 186. Mês mais ativo: dez; pico diário de 61 em 15 dez.</desc>
+<desc id="d">Insights do GitHub de devluqeta (mobile): linguagens por bytes de código nos 14 repositórios públicos — TypeScript 51,0%, CSS 25,9%, PHP 9,6%, HTML 5,9%, JavaScript 4,9%, Outros 2,6%. Atividade mensal (jan – dez 2026): jan 3, fev 3, mar 32, abr 23, mai 7, jun 14, jul 22, ago 10, set 7, out 41, nov 24, dez 187. Mês mais ativo: dez; pico diário de 61 em 15 dez.</desc>
 <style>.s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}text{text-rendering:geometricPrecision}</style>
 <defs>
 <linearGradient id="dj-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset=".5" stop-color="#060A14"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
@@ -88,13 +88,13 @@
 <text x="113.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">fev</text>
 </g><g>
 
-<path d="M145.0 612 V594.3 Q145.0 589.3 150.0 589.3 H168.0 Q173.0 589.3 173.0 594.3 V612 Z" fill="url(#ac-bar)"/>
-<text x="159.0" y="582.3" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">32</text>
+<path d="M145.0 612 V594.4 Q145.0 589.4 150.0 589.4 H168.0 Q173.0 589.4 173.0 594.4 V612 Z" fill="url(#ac-bar)"/>
+<text x="159.0" y="582.4" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">32</text>
 <text x="159.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">mar</text>
 </g><g>
 
-<path d="M191.0 612 V600.7 Q191.0 595.7 196.0 595.7 H214.0 Q219.0 595.7 219.0 600.7 V612 Z" fill="url(#ac-bar)"/>
-<text x="205.0" y="588.7" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">23</text>
+<path d="M191.0 612 V600.8 Q191.0 595.8 196.0 595.8 H214.0 Q219.0 595.8 219.0 600.8 V612 Z" fill="url(#ac-bar)"/>
+<text x="205.0" y="588.8" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">23</text>
 <text x="205.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">abr</text>
 </g><g>
 
@@ -108,8 +108,8 @@
 <text x="297.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">jun</text>
 </g><g>
 
-<path d="M329.0 612 V601.4 Q329.0 596.4 334.0 596.4 H352.0 Q357.0 596.4 357.0 601.4 V612 Z" fill="url(#ac-bar)"/>
-<text x="343.0" y="589.4" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">22</text>
+<path d="M329.0 612 V601.5 Q329.0 596.5 334.0 596.5 H352.0 Q357.0 596.5 357.0 601.5 V612 Z" fill="url(#ac-bar)"/>
+<text x="343.0" y="589.5" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">22</text>
 <text x="343.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">jul</text>
 </g><g>
 
@@ -123,21 +123,21 @@
 <text x="435.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">set</text>
 </g><g>
 
-<path d="M467.0 612 V587.9 Q467.0 582.9 472.0 582.9 H490.0 Q495.0 582.9 495.0 587.9 V612 Z" fill="url(#ac-bar)"/>
-<text x="481.0" y="575.9" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">41</text>
+<path d="M467.0 612 V588.1 Q467.0 583.1 472.0 583.1 H490.0 Q495.0 583.1 495.0 588.1 V612 Z" fill="url(#ac-bar)"/>
+<text x="481.0" y="576.1" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">41</text>
 <text x="481.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">out</text>
 </g><g>
 
-<path d="M513.0 612 V600.0 Q513.0 595.0 518.0 595.0 H536.0 Q541.0 595.0 541.0 600.0 V612 Z" fill="url(#ac-bar)"/>
-<text x="527.0" y="588.0" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">24</text>
+<path d="M513.0 612 V600.1 Q513.0 595.1 518.0 595.1 H536.0 Q541.0 595.1 541.0 600.1 V612 Z" fill="url(#ac-bar)"/>
+<text x="527.0" y="588.1" class="m" font-size="12.5" font-weight="500" fill="#B9CDE8" text-anchor="middle">24</text>
 <text x="527.0" y="634" class="m" font-size="13" font-weight="500" fill="#8FA6C4" text-anchor="middle">nov</text>
 </g><g>
 <rect x="556.0" y="477.0" width="34" height="135.0" rx="7" fill="#2F7DFF" opacity=".14"/>
 <path d="M559.0 612 V485.0 Q559.0 480.0 564.0 480.0 H582.0 Q587.0 480.0 587.0 485.0 V612 Z" fill="url(#ac-hot)"/>
-<text x="573.0" y="473.0" class="m" font-size="12.5" font-weight="700" fill="#D6EEFF" text-anchor="middle">186</text>
+<text x="573.0" y="473.0" class="m" font-size="12.5" font-weight="700" fill="#D6EEFF" text-anchor="middle">187</text>
 <text x="573.0" y="634" class="m" font-size="13" font-weight="700" fill="#7DD3FC" text-anchor="middle">dez</text>
 </g>
 <line x1="44" y1="652" x2="596" y2="652" stroke="#1B2E50" stroke-width="1"/>
-<text x="44" y="672" class="s" font-size="13.5" fill="#9FB3D1">Mês mais ativo: <tspan font-weight="700" fill="#E2ECFA">dez (186)</tspan></text>
+<text x="44" y="672" class="s" font-size="13.5" fill="#9FB3D1">Mês mais ativo: <tspan font-weight="700" fill="#E2ECFA">dez (187)</tspan></text>
 <text x="596" y="672" class="m" font-size="11.5" fill="#7DD3FC" text-anchor="end">pico: 61 em 15 dez</text>
 </svg>
