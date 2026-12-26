@@ -25,7 +25,7 @@
 </g>
 <rect x=".75" y=".75" width="638.5" height="728.5" rx="21.25" fill="none" stroke="url(#dn-edge)" stroke-width="1.5"/>
 <text x="28" y="38" class="m" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#5CC8FF">GITHUB // DASHBOARD</text>
-<text x="852" y="38" class="m" font-size="12" letter-spacing="1" fill="#7089AD" text-anchor="end">ATUALIZADO EM 25 DEZ 2026</text>
+<text x="852" y="38" class="m" font-size="12" letter-spacing="1" fill="#7089AD" text-anchor="end">ATUALIZADO EM 26 DEZ 2026</text>
 
 <text x="28" y="76" class="s" font-size="27" font-weight="700" fill="#F8FAFC">Métricas do perfil</text>
 <line x1="28" y1="90" x2="852" y2="90" stroke="#1B2C4B" stroke-width="1"/>
@@ -88,7 +88,7 @@
 <g transform="translate(47.00 569.00) scale(0.7500)" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g>
 <text x="79" y="583" class="m" font-size="11.5" font-weight="700" letter-spacing="1" fill="#8FA6C4">DIAS ATIVOS</text>
 <text x="43" y="622" class="s" font-size="38" font-weight="800" fill="#F8FAFC">87</text>
-<text x="43" y="646" class="m" font-size="10.5" fill="#5E7699">de 370 dias</text>
+<text x="43" y="646" class="m" font-size="10.5" fill="#5E7699">de 371 dias</text>
 <circle cx="297" cy="570" r="3" fill="#7DD3FC" opacity=".7"/>
 </g>
 <g>
