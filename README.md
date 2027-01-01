@@ -41,6 +41,6 @@ Sou técnico em Desenvolvimento de Sistemas pela ETEC e curso Engenharia de Soft
 
 ## Contato
 
-Para projetos sob medida, orçamentos ou uma conversa sobre tecnologia, [me chame pelo site](https://lucasdevbr.com.br), que também tem meu WhatsApp.
+Para projetos sob medida, orçamentos ou uma conversa sobre tecnologia, [fale comigo pelo site](https://lucasdevbr.com.br). Lá também está meu WhatsApp.
 
 E-mail: [lucasdevbr@outlook.com.br](mailto:lucasdevbr@outlook.com.br)
